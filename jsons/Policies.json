@@ -1,0 +1,247 @@
+[
+  {
+    "name": "Путь клана",
+    "era": "Союзы кланов",
+    "priorities": {
+      "Neutral": 5,
+      "Domination": 5
+    },
+    "uniques": [
+      "[+2 Culture] [in capital]"
+    ],
+    "policies": [
+      {
+        "name": "Семейный очаг",
+        "uniques": [
+          "[+1 Food] [in all cities]"
+        ],
+        "row": 1,
+        "column": 1,
+        "requires": []
+      },
+      {
+        "name": "Наследники школы",
+        "uniques": [
+          "[+1 Science] [in all cities]"
+        ],
+        "row": 1,
+        "column": 3,
+        "requires": []
+      },
+      {
+        "name": "Старейшины",
+        "uniques": [
+          "[+1 Happiness] [in all cities]"
+        ],
+        "row": 2,
+        "column": 2,
+        "requires": [
+          "Семейный очаг",
+          "Наследники школы"
+        ]
+      },
+      {
+        "name": "Путь клана Complete",
+        "uniques": [
+          "[+15]% growth [in all cities]"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Путь миссий",
+    "era": "Союзы кланов",
+    "priorities": {
+      "Neutral": 5,
+      "Domination": 5
+    },
+    "uniques": [
+      "[+3 Gold] [in capital]"
+    ],
+    "policies": [
+      {
+        "name": "Гонцы даймё",
+        "uniques": [
+          "[-25]% maintenance on road & railroads"
+        ],
+        "row": 1,
+        "column": 1,
+        "requires": []
+      },
+      {
+        "name": "Покровители",
+        "uniques": [
+          "Gifts of Gold to City-States generate [+25]% more Influence"
+        ],
+        "row": 1,
+        "column": 3,
+        "requires": []
+      },
+      {
+        "name": "Караванные стоянки",
+        "uniques": [
+          "[+2 Gold] from each Trade Route"
+        ],
+        "row": 2,
+        "column": 2,
+        "requires": [
+          "Гонцы даймё",
+          "Покровители"
+        ]
+      },
+      {
+        "name": "Путь миссий Complete",
+        "uniques": [
+          "[+15]% [Gold] [in all cities]"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Путь защиты",
+    "era": "Скрытые деревни",
+    "priorities": {
+      "Neutral": 5,
+      "Domination": 5
+    },
+    "uniques": [
+      "Units in cities cost no Maintenance"
+    ],
+    "policies": [
+      {
+        "name": "Ночные дозоры",
+        "uniques": [
+          "[+20]% Strength for cities <with a garrison>"
+        ],
+        "row": 1,
+        "column": 1,
+        "requires": []
+      },
+      {
+        "name": "Смена караула",
+        "uniques": [
+          "New [Military] units start with [8] XP [in all cities]"
+        ],
+        "row": 1,
+        "column": 3,
+        "requires": []
+      },
+      {
+        "name": "Эвакуация",
+        "uniques": [
+          "[Military] Units adjacent to this city heal [8] HP per turn when healing"
+        ],
+        "row": 2,
+        "column": 2,
+        "requires": [
+          "Ночные дозоры",
+          "Смена караула"
+        ]
+      },
+      {
+        "name": "Путь защиты Complete",
+        "uniques": [
+          "[+15]% Strength <when defending>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Путь АНБУ",
+    "era": "Войны шиноби",
+    "priorities": {
+      "Neutral": 5,
+      "Domination": 5
+    },
+    "uniques": [
+      "[+10]% XP gained from combat"
+    ],
+    "policies": [
+      {
+        "name": "Слежка",
+        "uniques": [
+          "[+1] Sight <for [Scout] units>"
+        ],
+        "row": 1,
+        "column": 1,
+        "requires": []
+      },
+      {
+        "name": "Вербовка",
+        "uniques": [
+          "[+15]% Production when constructing [Military] units [in all cities]"
+        ],
+        "row": 1,
+        "column": 3,
+        "requires": []
+      },
+      {
+        "name": "Книга розыска",
+        "uniques": [
+          "Earn [40]% of killed [Military] unit's [Strength] as [Gold]"
+        ],
+        "row": 2,
+        "column": 2,
+        "requires": [
+          "Слежка",
+          "Вербовка"
+        ]
+      },
+      {
+        "name": "Путь АНБУ Complete",
+        "uniques": [
+          "[+12]% Strength <when attacking>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Путь печатей",
+    "era": "Войны шиноби",
+    "priorities": {
+      "Neutral": 5,
+      "Domination": 5
+    },
+    "uniques": [
+      "Provides [2] [Чакра]"
+    ],
+    "policies": [
+      {
+        "name": "Устный завет",
+        "uniques": [
+          "[+10]% [Culture] [in all cities]"
+        ],
+        "row": 1,
+        "column": 1,
+        "requires": []
+      },
+      {
+        "name": "Мастера каллиграфии",
+        "uniques": [
+          "[+10]% [Science] [in all cities]"
+        ],
+        "row": 1,
+        "column": 3,
+        "requires": []
+      },
+      {
+        "name": "Запечатанный запас",
+        "uniques": [
+          "Provides [3] [Чакра]"
+        ],
+        "row": 2,
+        "column": 2,
+        "requires": [
+          "Устный завет",
+          "Мастера каллиграфии"
+        ]
+      },
+      {
+        "name": "Путь печатей Complete",
+        "uniques": [
+          "[+15]% [Production] [in all cities]"
+        ]
+      }
+    ]
+  }
+]

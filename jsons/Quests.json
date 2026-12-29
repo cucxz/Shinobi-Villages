@@ -1,0 +1,54 @@
+[
+  {
+    "name": "Route",
+    "description": "Проложите тракт от вашей столицы до нашего поселения.",
+    "influence": 50
+  },
+  {
+    "name": "Clear Barbarian Camp",
+    "description": "У заставы разбили лагерь нукэнины. Уничтожьте их логово, пока они не перехватили гонцов.",
+    "type": "Global",
+    "influence": 50,
+    "minimumCivs": 1
+  },
+  {
+    "name": "Connect Resource",
+    "description": "Нашим мастерам нужен новый товар. Наладьте поставки ресурса [tileResource]."
+  },
+  {
+    "name": "Find Player",
+    "description": "На свитке указано имя цели — [civName]. За сведения о положении её земель полагается награда.",
+    "influence": 35
+  },
+  {
+    "name": "Find Natural Wonder",
+    "description": "На старой карте осталось только название — [naturalWonder]. Отправьте следопытов выяснить, где это место."
+  },
+  {
+    "name": "Give Gold",
+    "description": "После набега наши склады опустели. Виновники — [civName]. Пришлите рё на восстановление поселения.",
+    "influence": 20,
+    "duration": 30
+  },
+  {
+    "name": "Pledge to Protect",
+    "description": "На границе появились вражеские отряды. Их послала сторона [civName]. Обещайте защитить нас.",
+    "influence": 20,
+    "duration": 30
+  },
+  {
+    "name": "Contest Culture",
+    "description": "Награду получит деревня с наибольшим приростом традиций за время состязания.",
+    "type": "Global",
+    "duration": 30,
+    "minimumCivs": 3
+  },
+  {
+    "name": "Invest",
+    "description": "Пока идёт ярмарка, пожертвования в рё приносят на [50]% больше влияния.",
+    "type": "Global",
+    "influence": 0,
+    "duration": 30,
+    "minimumCivs": 2
+  }
+]

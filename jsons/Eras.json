@@ -1,0 +1,121 @@
+[
+  {
+    "name": "Союзы кланов",
+    "researchAgreementCost": 100,
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 1,
+    "startingMilitaryUnitCount": 2,
+    "startingMilitaryUnit": "Гэнин",
+    "startingGold": 40,
+    "startingCulture": 0,
+    "settlerPopulation": 1,
+    "settlerBuildings": [],
+    "baseUnitBuyCost": 150,
+    "embarkDefense": 6,
+    "startPercent": 0,
+    "citySound": "cityAncient",
+    "iconRGB": [
+      102,
+      154,
+      97
+    ]
+  },
+  {
+    "name": "Скрытые деревни",
+    "researchAgreementCost": 170,
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 1,
+    "startingMilitaryUnitCount": 2,
+    "startingMilitaryUnit": "Гэнин",
+    "startingGold": 130,
+    "startingCulture": 35,
+    "settlerPopulation": 2,
+    "settlerBuildings": [
+      "Академия шиноби"
+    ],
+    "baseUnitBuyCost": 260,
+    "embarkDefense": 10,
+    "startPercent": 17,
+    "citySound": "cityAncient",
+    "iconRGB": [
+      212,
+      152,
+      69
+    ]
+  },
+  {
+    "name": "Войны шиноби",
+    "researchAgreementCost": 240,
+    "startingSettlerCount": 2,
+    "startingWorkerCount": 1,
+    "startingMilitaryUnitCount": 3,
+    "startingMilitaryUnit": "Тюнин",
+    "startingGold": 220,
+    "startingCulture": 70,
+    "settlerPopulation": 3,
+    "settlerBuildings": [
+      "Академия шиноби",
+      "Двор поручений"
+    ],
+    "baseUnitBuyCost": 370,
+    "embarkDefense": 15,
+    "startPercent": 34,
+    "citySound": "cityAncient",
+    "iconRGB": [
+      210,
+      94,
+      67
+    ]
+  },
+  {
+    "name": "Век тайных техник",
+    "researchAgreementCost": 310,
+    "startingSettlerCount": 2,
+    "startingWorkerCount": 1,
+    "startingMilitaryUnitCount": 3,
+    "startingMilitaryUnit": "Дзёнин",
+    "startingGold": 310,
+    "startingCulture": 105,
+    "settlerPopulation": 4,
+    "settlerBuildings": [
+      "Академия шиноби",
+      "Двор поручений",
+      "Зал чакры"
+    ],
+    "baseUnitBuyCost": 480,
+    "embarkDefense": 23,
+    "startPercent": 51,
+    "citySound": "cityAncient",
+    "iconRGB": [
+      138,
+      113,
+      180
+    ]
+  },
+  {
+    "name": "Союзные силы",
+    "researchAgreementCost": 380,
+    "startingSettlerCount": 2,
+    "startingWorkerCount": 1,
+    "startingMilitaryUnitCount": 4,
+    "startingMilitaryUnit": "Дзёнин",
+    "startingGold": 400,
+    "startingCulture": 140,
+    "settlerPopulation": 5,
+    "settlerBuildings": [
+      "Академия шиноби",
+      "Двор поручений",
+      "Зал чакры",
+      "Архив техник"
+    ],
+    "baseUnitBuyCost": 590,
+    "embarkDefense": 36,
+    "startPercent": 68,
+    "citySound": "cityAncient",
+    "iconRGB": [
+      71,
+      137,
+      152
+    ]
+  }
+]

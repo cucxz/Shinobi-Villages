@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Дозор",
+    "color": [
+      218,
+      84,
+      99
+    ],
+    "friendBonusUniques": [
+      "[+4 Gold]"
+    ],
+    "allyBonusUniques": [
+      "[+8 Gold]"
+    ]
+  },
+  {
+    "name": "Караван",
+    "color": [
+      229,
+      180,
+      65
+    ],
+    "friendBonusUniques": [
+      "[+2 Happiness]"
+    ],
+    "allyBonusUniques": [
+      "[+4 Happiness]"
+    ]
+  },
+  {
+    "name": "Святилище",
+    "color": [
+      105,
+      178,
+      135
+    ],
+    "friendBonusUniques": [
+      "[+3 Culture]"
+    ],
+    "allyBonusUniques": [
+      "[+6 Culture]"
+    ]
+  }
+]

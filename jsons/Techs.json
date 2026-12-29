@@ -1,0 +1,378 @@
+[
+  {
+    "columnNumber": 0,
+    "era": "Союзы кланов",
+    "techCost": 10,
+    "buildingCost": 45,
+    "wonderCost": 140,
+    "techs": [
+      {
+        "name": "Обет клана",
+        "row": 5,
+        "prerequisites": [],
+        "uniques": [
+          "Starting tech"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 1,
+    "era": "Союзы кланов",
+    "techCost": 40,
+    "buildingCost": 73,
+    "wonderCost": 220,
+    "techs": [
+      {
+        "name": "Сигнальные тропы",
+        "row": 2,
+        "prerequisites": [
+          "Обет клана"
+        ],
+        "uniques": []
+      },
+      {
+        "name": "Контроль чакры",
+        "row": 5,
+        "prerequisites": [
+          "Обет клана"
+        ],
+        "uniques": []
+      },
+      {
+        "name": "Сюрикендзюцу",
+        "row": 8,
+        "prerequisites": [
+          "Обет клана"
+        ],
+        "uniques": []
+      }
+    ]
+  },
+  {
+    "columnNumber": 2,
+    "era": "Скрытые деревни",
+    "techCost": 85,
+    "buildingCost": 101,
+    "wonderCost": 300,
+    "techs": [
+      {
+        "name": "Договор с даймё",
+        "row": 2,
+        "prerequisites": [
+          "Сигнальные тропы"
+        ],
+        "uniques": [
+          "Enables establishment of embassies"
+        ]
+      },
+      {
+        "name": "Хождение по воде",
+        "row": 4,
+        "prerequisites": [
+          "Контроль чакры"
+        ],
+        "uniques": [
+          "Enables embarkation for land units"
+        ]
+      },
+      {
+        "name": "Тайдзюцу",
+        "row": 6,
+        "prerequisites": [
+          "Контроль чакры"
+        ],
+        "uniques": []
+      },
+      {
+        "name": "Взрывные печати",
+        "row": 8,
+        "prerequisites": [
+          "Сюрикендзюцу"
+        ],
+        "uniques": []
+      }
+    ]
+  },
+  {
+    "columnNumber": 3,
+    "era": "Скрытые деревни",
+    "techCost": 155,
+    "buildingCost": 129,
+    "wonderCost": 380,
+    "techs": [
+      {
+        "name": "Обмен свитками",
+        "row": 1,
+        "prerequisites": [
+          "Договор с даймё"
+        ],
+        "uniques": [
+          "Enables Open Borders agreements",
+          "Enables conversion of city production to [Gold]"
+        ]
+      },
+      {
+        "name": "Ирьёниндзюцу",
+        "row": 3,
+        "prerequisites": [
+          "Хождение по воде"
+        ],
+        "uniques": []
+      },
+      {
+        "name": "Экзамен на тюнина",
+        "row": 5,
+        "prerequisites": [
+          "Тайдзюцу",
+          "Сюрикендзюцу"
+        ],
+        "uniques": []
+      },
+      {
+        "name": "Гэндзюцу",
+        "row": 7,
+        "prerequisites": [
+          "Взрывные печати",
+          "Контроль чакры"
+        ],
+        "uniques": []
+      }
+    ]
+  },
+  {
+    "columnNumber": 4,
+    "era": "Войны шиноби",
+    "techCost": 255,
+    "buildingCost": 157,
+    "wonderCost": 460,
+    "techs": [
+      {
+        "name": "Суйтон",
+        "row": 1,
+        "prerequisites": [
+          "Хождение по воде",
+          "Обмен свитками"
+        ],
+        "uniques": [
+          "Enables [Embarked] units to enter ocean tiles",
+          "[+1] Movement <for [Embarked] units>"
+        ]
+      },
+      {
+        "name": "Дотон",
+        "row": 3,
+        "prerequisites": [
+          "Ирьёниндзюцу"
+        ],
+        "uniques": []
+      },
+      {
+        "name": "Катон",
+        "row": 5,
+        "prerequisites": [
+          "Экзамен на тюнина"
+        ],
+        "uniques": []
+      },
+      {
+        "name": "Футон",
+        "row": 7,
+        "prerequisites": [
+          "Гэндзюцу"
+        ],
+        "uniques": []
+      },
+      {
+        "name": "Райтон",
+        "row": 9,
+        "prerequisites": [
+          "Экзамен на тюнина",
+          "Взрывные печати"
+        ],
+        "uniques": []
+      }
+    ]
+  },
+  {
+    "columnNumber": 5,
+    "era": "Войны шиноби",
+    "techCost": 460,
+    "buildingCost": 185,
+    "wonderCost": 540,
+    "techs": [
+      {
+        "name": "Барьерные техники",
+        "row": 2,
+        "prerequisites": [
+          "Суйтон",
+          "Дотон"
+        ],
+        "uniques": []
+      },
+      {
+        "name": "Штаб дивизий",
+        "row": 4,
+        "prerequisites": [
+          "Катон",
+          "Дотон"
+        ],
+        "uniques": [
+          "Enables Defensive Pacts"
+        ]
+      },
+      {
+        "name": "Сенсорика",
+        "row": 6,
+        "prerequisites": [
+          "Футон",
+          "Катон"
+        ],
+        "uniques": []
+      },
+      {
+        "name": "Нинтайдзюцу",
+        "row": 8,
+        "prerequisites": [
+          "Райтон"
+        ],
+        "uniques": []
+      }
+    ]
+  },
+  {
+    "columnNumber": 6,
+    "era": "Век тайных техник",
+    "techCost": 770,
+    "buildingCost": 213,
+    "wonderCost": 620,
+    "techs": [
+      {
+        "name": "Фуиндзюцу",
+        "row": 2,
+        "prerequisites": [
+          "Барьерные техники"
+        ],
+        "uniques": []
+      },
+      {
+        "name": "Школа дзёнинов",
+        "row": 5,
+        "prerequisites": [
+          "Штаб дивизий",
+          "Сенсорика"
+        ],
+        "uniques": [
+          "Enables Research agreements",
+          "Enables conversion of city production to [Science]"
+        ]
+      },
+      {
+        "name": "Договор призыва",
+        "row": 8,
+        "prerequisites": [
+          "Нинтайдзюцу",
+          "Сенсорика"
+        ],
+        "uniques": []
+      }
+    ]
+  },
+  {
+    "columnNumber": 7,
+    "era": "Век тайных техник",
+    "techCost": 1200,
+    "buildingCost": 241,
+    "wonderCost": 700,
+    "techs": [
+      {
+        "name": "Печать Восьми Триграмм",
+        "row": 2,
+        "prerequisites": [
+          "Фуиндзюцу"
+        ],
+        "uniques": []
+      },
+      {
+        "name": "Секретные техники кланов",
+        "row": 5,
+        "prerequisites": [
+          "Школа дзёнинов"
+        ],
+        "uniques": []
+      },
+      {
+        "name": "Сэндзюцу",
+        "row": 8,
+        "prerequisites": [
+          "Договор призыва"
+        ],
+        "uniques": []
+      }
+    ]
+  },
+  {
+    "columnNumber": 8,
+    "era": "Союзные силы",
+    "techCost": 1850,
+    "buildingCost": 269,
+    "wonderCost": 780,
+    "techs": [
+      {
+        "name": "Совет пяти Каге",
+        "row": 3,
+        "prerequisites": [
+          "Печать Восьми Триграмм",
+          "Секретные техники кланов"
+        ],
+        "uniques": []
+      },
+      {
+        "name": "Природная энергия",
+        "row": 7,
+        "prerequisites": [
+          "Сэндзюцу",
+          "Секретные техники кланов"
+        ],
+        "uniques": []
+      }
+    ]
+  },
+  {
+    "columnNumber": 9,
+    "era": "Союзные силы",
+    "techCost": 2600,
+    "buildingCost": 297,
+    "wonderCost": 860,
+    "techs": [
+      {
+        "name": "Объединённое командование",
+        "row": 5,
+        "prerequisites": [
+          "Совет пяти Каге",
+          "Природная энергия"
+        ],
+        "uniques": []
+      }
+    ]
+  },
+  {
+    "columnNumber": 10,
+    "era": "Союзные силы",
+    "techCost": 3600,
+    "buildingCost": 325,
+    "wonderCost": 940,
+    "techs": [
+      {
+        "name": "Путь ниндзя",
+        "row": 5,
+        "prerequisites": [
+          "Объединённое командование"
+        ],
+        "uniques": [
+          "Can be continually researched"
+        ]
+      }
+    ]
+  }
+]

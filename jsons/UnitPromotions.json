@@ -1,0 +1,158 @@
+[
+  {
+    "name": "Шаг по ветвям",
+    "uniques": [
+      "Ignores terrain cost"
+    ],
+    "unitTypes": [
+      "Sword",
+      "Scout",
+      "Archery",
+      "Siege",
+      "Melee Water"
+    ],
+    "prerequisites": [],
+    "row": 1,
+    "column": 1
+  },
+  {
+    "name": "Глаз разведчика",
+    "uniques": [
+      "[+1] Sight"
+    ],
+    "unitTypes": [
+      "Sword",
+      "Scout",
+      "Archery",
+      "Siege",
+      "Melee Water"
+    ],
+    "prerequisites": [
+      "Шаг по ветвям"
+    ],
+    "row": 2,
+    "column": 1
+  },
+  {
+    "name": "Сброс оков",
+    "uniques": [
+      "Ignores Zone of Control"
+    ],
+    "unitTypes": [
+      "Sword",
+      "Scout",
+      "Archery",
+      "Siege",
+      "Melee Water"
+    ],
+    "prerequisites": [
+      "Глаз разведчика"
+    ],
+    "row": 3,
+    "column": 1
+  },
+  {
+    "name": "Железная стойка",
+    "uniques": [
+      "[+15]% Strength <when defending>"
+    ],
+    "unitTypes": [
+      "Sword",
+      "Scout",
+      "Archery",
+      "Siege",
+      "Melee Water"
+    ],
+    "prerequisites": [],
+    "row": 1,
+    "column": 2
+  },
+  {
+    "name": "Каменная кожа",
+    "uniques": [
+      "[+20]% Strength <when defending>"
+    ],
+    "unitTypes": [
+      "Sword",
+      "Scout",
+      "Archery",
+      "Siege",
+      "Melee Water"
+    ],
+    "prerequisites": [
+      "Железная стойка"
+    ],
+    "row": 2,
+    "column": 2
+  },
+  {
+    "name": "Чакра исцеления",
+    "uniques": [
+      "[+10] HP when healing"
+    ],
+    "unitTypes": [
+      "Sword",
+      "Scout",
+      "Archery",
+      "Siege",
+      "Melee Water"
+    ],
+    "prerequisites": [
+      "Каменная кожа"
+    ],
+    "row": 3,
+    "column": 2
+  },
+  {
+    "name": "Выпад",
+    "uniques": [
+      "[+15]% Strength <when attacking>"
+    ],
+    "unitTypes": [
+      "Sword",
+      "Scout",
+      "Archery",
+      "Siege",
+      "Melee Water"
+    ],
+    "prerequisites": [],
+    "row": 1,
+    "column": 3
+  },
+  {
+    "name": "Рывок молнии",
+    "uniques": [
+      "[+20]% Strength <when attacking>"
+    ],
+    "unitTypes": [
+      "Sword",
+      "Scout",
+      "Archery",
+      "Siege",
+      "Melee Water"
+    ],
+    "prerequisites": [
+      "Выпад"
+    ],
+    "row": 2,
+    "column": 3
+  },
+  {
+    "name": "Мгновенное перемещение",
+    "uniques": [
+      "Can move after attacking"
+    ],
+    "unitTypes": [
+      "Sword",
+      "Scout",
+      "Archery",
+      "Siege",
+      "Melee Water"
+    ],
+    "prerequisites": [
+      "Рывок молнии"
+    ],
+    "row": 3,
+    "column": 3
+  }
+]

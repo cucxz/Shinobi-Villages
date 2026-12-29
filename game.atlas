@@ -1,0 +1,3933 @@
+
+game.png
+size: 1024, 1024
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+NationIcons/Коноха
+  rotate: false
+  xy: 3, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+NationIcons/Суна
+  rotate: false
+  xy: 88, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+NationIcons/Кири
+  rotate: false
+  xy: 173, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+NationIcons/Ива
+  rotate: false
+  xy: 258, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+NationIcons/Кумо
+  rotate: false
+  xy: 343, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+NationIcons/Амэ
+  rotate: false
+  xy: 428, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+NationIcons/Куса
+  rotate: false
+  xy: 513, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+NationIcons/Таки
+  rotate: false
+  xy: 598, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+NationIcons/Ото
+  rotate: false
+  xy: 683, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+NationIcons/Югакурэ
+  rotate: false
+  xy: 768, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+NationIcons/Симогакурэ
+  rotate: false
+  xy: 853, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+NationIcons/Удзусио
+  rotate: false
+  xy: 938, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+NationIcons/Хоси
+  rotate: false
+  xy: 3, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+NationIcons/Такуми
+  rotate: false
+  xy: 88, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+NationIcons/Юки
+  rotate: false
+  xy: 173, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+NationIcons/Страна Железа
+  rotate: false
+  xy: 173, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+NationIcons/Страна Волн
+  rotate: false
+  xy: 598, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+NationIcons/Гора Мёбоку
+  rotate: false
+  xy: 173, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+NationIcons/Пещера Рюти
+  rotate: false
+  xy: 938, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+NationIcons/Лес Сиккоцу
+  rotate: false
+  xy: 3, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Обет клана
+  rotate: false
+  xy: 258, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Сигнальные тропы
+  rotate: false
+  xy: 343, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Контроль чакры
+  rotate: false
+  xy: 258, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Сюрикендзюцу
+  rotate: false
+  xy: 428, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Договор с даймё
+  rotate: false
+  xy: 258, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Хождение по воде
+  rotate: false
+  xy: 513, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Тайдзюцу
+  rotate: false
+  xy: 598, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Взрывные печати
+  rotate: false
+  xy: 258, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Обмен свитками
+  rotate: false
+  xy: 258, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Ирьёниндзюцу
+  rotate: false
+  xy: 683, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Экзамен на тюнина
+  rotate: false
+  xy: 428, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Гэндзюцу
+  rotate: false
+  xy: 343, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Суйтон
+  rotate: false
+  xy: 513, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Дотон
+  rotate: false
+  xy: 768, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Катон
+  rotate: false
+  xy: 853, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Футон
+  rotate: false
+  xy: 938, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Райтон
+  rotate: false
+  xy: 3, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Барьерные техники
+  rotate: false
+  xy: 88, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Штаб дивизий
+  rotate: false
+  xy: 173, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Сенсорика
+  rotate: false
+  xy: 343, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Нинтайдзюцу
+  rotate: false
+  xy: 3, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Фуиндзюцу
+  rotate: false
+  xy: 258, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Школа дзёнинов
+  rotate: false
+  xy: 173, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Договор призыва
+  rotate: false
+  xy: 343, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Печать Восьми Триграмм
+  rotate: false
+  xy: 258, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Секретные техники кланов
+  rotate: false
+  xy: 258, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Сэндзюцу
+  rotate: false
+  xy: 428, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Совет пяти Каге
+  rotate: false
+  xy: 173, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Природная энергия
+  rotate: false
+  xy: 428, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Объединённое командование
+  rotate: false
+  xy: 258, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TechIcons/Путь ниндзя
+  rotate: false
+  xy: 428, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TerrainIcons/Долина Завершения
+  rotate: false
+  xy: 513, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TerrainIcons/Лес смерти
+  rotate: false
+  xy: 428, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TerrainIcons/Ущелье Облачной Молнии
+  rotate: false
+  xy: 3, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TerrainIcons/Остров Черепаха
+  rotate: false
+  xy: 343, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TerrainIcons/Пустыня Страны Ветра
+  rotate: false
+  xy: 938, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+ResourceIcons/Целебные травы
+  rotate: false
+  xy: 428, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+ResourceIcons/Рис для онигири
+  rotate: false
+  xy: 513, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+ResourceIcons/Гончие нинкэн
+  rotate: false
+  xy: 343, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+ResourceIcons/Чакропроводящий металл
+  rotate: false
+  xy: 598, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+ResourceIcons/Зимние плащи
+  rotate: false
+  xy: 88, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+ResourceIcons/Чернила мастеров
+  rotate: false
+  xy: 513, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+ResourceIcons/Камни печатей
+  rotate: false
+  xy: 258, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+ResourceIcons/Храмовые благовония
+  rotate: false
+  xy: 853, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+ResourceIcons/Резные амулеты
+  rotate: false
+  xy: 258, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+ResourceIcons/Шёлк для свитков
+  rotate: false
+  xy: 258, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+ResourceIcons/Пряности для рамена
+  rotate: false
+  xy: 513, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+ResourceIcons/Сливовое вино
+  rotate: false
+  xy: 513, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+ResourceIcons/Чакра
+  rotate: false
+  xy: 853, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Основатели
+  rotate: false
+  xy: 173, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Строители
+  rotate: false
+  xy: 598, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Речные мастера
+  rotate: false
+  xy: 513, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Командир дивизии
+  rotate: false
+  xy: 683, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Гэнин
+  rotate: false
+  xy: 598, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Тюнин
+  rotate: false
+  xy: 768, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Дзёнин
+  rotate: false
+  xy: 853, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Капитан АНБУ
+  rotate: false
+  xy: 853, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Следопыт
+  rotate: false
+  xy: 343, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Сенсор
+  rotate: false
+  xy: 343, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Искатель АНБУ
+  rotate: false
+  xy: 343, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Охотник за нукэнинами
+  rotate: false
+  xy: 853, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Метатели сюрикенов
+  rotate: false
+  xy: 428, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Отряд ниндзюцу
+  rotate: false
+  xy: 258, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Стихийная группа
+  rotate: false
+  xy: 938, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Мастера стихий
+  rotate: false
+  xy: 853, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Группа подрыва
+  rotate: false
+  xy: 938, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Разрушители барьеров
+  rotate: false
+  xy: 258, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Отряд фуиндзюцу
+  rotate: false
+  xy: 258, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Ирьёнин
+  rotate: false
+  xy: 683, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Полевой медик
+  rotate: false
+  xy: 683, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Лекарь дивизии
+  rotate: false
+  xy: 683, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Отряд нинкэн
+  rotate: false
+  xy: 343, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Стая преследования
+  rotate: false
+  xy: 343, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Призыв гончих
+  rotate: false
+  xy: 343, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Группа кендзюцу
+  rotate: false
+  xy: 768, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Клинки чакры
+  rotate: false
+  xy: 3, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Нинтайдзюцу молнии
+  rotate: false
+  xy: 3, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Грозовой авангард
+  rotate: false
+  xy: 3, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Мастера огня
+  rotate: false
+  xy: 853, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Огненная завеса
+  rotate: false
+  xy: 853, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Скрытый дозор
+  rotate: false
+  xy: 513, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Мастера воды
+  rotate: false
+  xy: 513, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Дивизия проливов
+  rotate: false
+  xy: 513, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Отряд призыва
+  rotate: false
+  xy: 343, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Хранители природной энергии
+  rotate: false
+  xy: 428, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Дозор Хьюга
+  rotate: false
+  xy: 3, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Дозор Хьюга • элита
+  rotate: false
+  xy: 3, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Кукловоды Песка
+  rotate: false
+  xy: 88, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Кукловоды Песка • элита
+  rotate: false
+  xy: 88, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Мечники тумана
+  rotate: false
+  xy: 173, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Мечники тумана • элита
+  rotate: false
+  xy: 173, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Корпус взрыва
+  rotate: false
+  xy: 258, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Корпус взрыва • элита
+  rotate: false
+  xy: 258, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Гвардия молнии
+  rotate: false
+  xy: 343, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Гвардия молнии • элита
+  rotate: false
+  xy: 343, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Часовые ливня
+  rotate: false
+  xy: 428, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Часовые ливня • элита
+  rotate: false
+  xy: 428, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Ловчие Травы
+  rotate: false
+  xy: 513, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Ловчие Травы • элита
+  rotate: false
+  xy: 513, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Стражи великого древа
+  rotate: false
+  xy: 598, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Стражи великого древа • элита
+  rotate: false
+  xy: 598, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Группа резонанса
+  rotate: false
+  xy: 683, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Группа резонанса • элита
+  rotate: false
+  xy: 683, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Лекари источников
+  rotate: false
+  xy: 768, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Лекари источников • элита
+  rotate: false
+  xy: 768, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Стражи зимника
+  rotate: false
+  xy: 853, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Стражи зимника • элита
+  rotate: false
+  xy: 853, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Мастера узловых печатей
+  rotate: false
+  xy: 938, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Мастера узловых печатей • элита
+  rotate: false
+  xy: 938, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Крылья павлина
+  rotate: false
+  xy: 3, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Крылья павлина • элита
+  rotate: false
+  xy: 3, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Оружейники Такуми
+  rotate: false
+  xy: 88, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Оружейники Такуми • элита
+  rotate: false
+  xy: 88, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Ледяная стража
+  rotate: false
+  xy: 173, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitIcons/Ледяная стража • элита
+  rotate: false
+  xy: 173, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Шаг по ветвям
+  rotate: false
+  xy: 428, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Глаз разведчика
+  rotate: false
+  xy: 343, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Сброс оков
+  rotate: false
+  xy: 938, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Железная стойка
+  rotate: false
+  xy: 88, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Каменная кожа
+  rotate: false
+  xy: 768, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Чакра исцеления
+  rotate: false
+  xy: 683, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Выпад
+  rotate: false
+  xy: 598, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Рывок молнии
+  rotate: false
+  xy: 3, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Мгновенное перемещение
+  rotate: false
+  xy: 853, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Резиденция главы
+  rotate: false
+  xy: 173, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Академия шиноби
+  rotate: false
+  xy: 258, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Лавка рамена
+  rotate: false
+  xy: 513, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Двор поручений
+  rotate: false
+  xy: 938, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Зал чакры
+  rotate: false
+  xy: 853, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Додзё
+  rotate: false
+  xy: 768, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Кузница кунаев
+  rotate: false
+  xy: 598, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Архив техник
+  rotate: false
+  xy: 258, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Госпиталь шиноби
+  rotate: false
+  xy: 683, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Дом даймё
+  rotate: false
+  xy: 173, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Каменные ворота
+  rotate: false
+  xy: 768, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Сторожевая печать
+  rotate: false
+  xy: 938, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Арена экзамена
+  rotate: false
+  xy: 428, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Верфь речных патрулей
+  rotate: false
+  xy: 513, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Бюро разведки
+  rotate: false
+  xy: 343, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Барьерный купол
+  rotate: false
+  xy: 88, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Штаб снабжения
+  rotate: false
+  xy: 683, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Хранилище печатей
+  rotate: false
+  xy: 258, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Питомник призыва
+  rotate: false
+  xy: 343, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Роща отшельников
+  rotate: false
+  xy: 428, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Дом собраний Каге
+  rotate: false
+  xy: 173, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Великий мост Страны Волн
+  rotate: false
+  xy: 513, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Святилище масок
+  rotate: false
+  xy: 853, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Нейтральный зал самураев
+  rotate: false
+  xy: 768, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Квартал клана
+  rotate: false
+  xy: 173, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Двор клана Хьюга
+  rotate: false
+  xy: 3, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Мастерская марионеток
+  rotate: false
+  xy: 88, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Дом семи мечей
+  rotate: false
+  xy: 173, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Каменные террасы
+  rotate: false
+  xy: 258, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Грозовой полигон
+  rotate: false
+  xy: 343, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Башня дождя
+  rotate: false
+  xy: 428, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Бюро тайных свитков
+  rotate: false
+  xy: 513, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Корни великого древа
+  rotate: false
+  xy: 598, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Подземная лаборатория
+  rotate: false
+  xy: 683, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Купальни источников
+  rotate: false
+  xy: 768, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Приют на перевале
+  rotate: false
+  xy: 853, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Храм Удзумаки
+  rotate: false
+  xy: 938, 3
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Павильон метеорита
+  rotate: false
+  xy: 3, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Литейный двор
+  rotate: false
+  xy: 88, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+BuildingIcons/Арсенал чакровой брони
+  rotate: false
+  xy: 173, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+PolicyBranchIcons/Путь клана
+  rotate: false
+  xy: 428, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+PolicyIcons/Семейный очаг
+  rotate: false
+  xy: 428, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+PolicyIcons/Наследники школы
+  rotate: false
+  xy: 258, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+PolicyIcons/Старейшины
+  rotate: false
+  xy: 428, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+PolicyIcons/Путь клана Complete
+  rotate: false
+  xy: 428, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+PolicyBranchIcons/Путь миссий
+  rotate: false
+  xy: 258, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+PolicyIcons/Гонцы даймё
+  rotate: false
+  xy: 513, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+PolicyIcons/Покровители
+  rotate: false
+  xy: 173, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+PolicyIcons/Караванные стоянки
+  rotate: false
+  xy: 513, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+PolicyIcons/Путь миссий Complete
+  rotate: false
+  xy: 258, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+PolicyBranchIcons/Путь защиты
+  rotate: false
+  xy: 88, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+PolicyIcons/Ночные дозоры
+  rotate: false
+  xy: 343, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+PolicyIcons/Смена караула
+  rotate: false
+  xy: 88, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+PolicyIcons/Эвакуация
+  rotate: false
+  xy: 683, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+PolicyIcons/Путь защиты Complete
+  rotate: false
+  xy: 88, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+PolicyBranchIcons/Путь АНБУ
+  rotate: false
+  xy: 853, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+PolicyIcons/Слежка
+  rotate: false
+  xy: 853, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+PolicyIcons/Вербовка
+  rotate: false
+  xy: 598, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+PolicyIcons/Книга розыска
+  rotate: false
+  xy: 938, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+PolicyIcons/Путь АНБУ Complete
+  rotate: false
+  xy: 853, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+PolicyBranchIcons/Путь печатей
+  rotate: false
+  xy: 258, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+PolicyIcons/Устный завет
+  rotate: false
+  xy: 683, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+PolicyIcons/Мастера каллиграфии
+  rotate: false
+  xy: 258, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+PolicyIcons/Запечатанный запас
+  rotate: false
+  xy: 853, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+PolicyIcons/Путь печатей Complete
+  rotate: false
+  xy: 258, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+Council/Доска поручений
+  rotate: false
+  xy: 3, 258
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+Council/Перехват свитка
+  rotate: false
+  xy: 88, 258
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+Council/За линией фронта
+  rotate: false
+  xy: 173, 258
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+Council/След Акацуки
+  rotate: false
+  xy: 258, 258
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+Council/Два свитка
+  rotate: false
+  xy: 343, 258
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+Council/Угроза у ворот
+  rotate: false
+  xy: 428, 258
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+Council/Совместная миссия
+  rotate: false
+  xy: 513, 258
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+Council/Саммит в Стране Железа
+  rotate: false
+  xy: 598, 258
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+Council/Цена метеорита
+  rotate: false
+  xy: 683, 258
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+Council/Возрождение Водоворота
+  rotate: false
+  xy: 768, 258
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+CityStateIcons/Дозор
+  rotate: false
+  xy: 343, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+CityStateIcons/Караван
+  rotate: false
+  xy: 513, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+CityStateIcons/Святилище
+  rotate: false
+  xy: 173, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+NationIcons/Barbarians
+  rotate: false
+  xy: 853, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+NationIcons/Spectator
+  rotate: false
+  xy: 343, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Barbarian encampment
+  rotate: false
+  xy: 853, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Ancient ruins
+  rotate: false
+  xy: 258, 88
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+ImprovementIcons/City center
+  rotate: false
+  xy: 173, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+ImprovementIcons/Fort
+  rotate: false
+  xy: 88, 173
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Основатели
+  rotate: false
+  xy: 853, 258
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Строители
+  rotate: false
+  xy: 938, 258
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Речные мастера
+  rotate: false
+  xy: 3, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Командир дивизии
+  rotate: false
+  xy: 88, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Гэнин
+  rotate: false
+  xy: 173, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Тюнин
+  rotate: false
+  xy: 258, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Дзёнин
+  rotate: false
+  xy: 343, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Капитан АНБУ
+  rotate: false
+  xy: 428, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Следопыт
+  rotate: false
+  xy: 513, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Сенсор
+  rotate: false
+  xy: 598, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Искатель АНБУ
+  rotate: false
+  xy: 683, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Охотник за нукэнинами
+  rotate: false
+  xy: 768, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Метатели сюрикенов
+  rotate: false
+  xy: 853, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Отряд ниндзюцу
+  rotate: false
+  xy: 938, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Стихийная группа
+  rotate: false
+  xy: 3, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Мастера стихий
+  rotate: false
+  xy: 88, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Группа подрыва
+  rotate: false
+  xy: 173, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Разрушители барьеров
+  rotate: false
+  xy: 258, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Отряд фуиндзюцу
+  rotate: false
+  xy: 343, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Ирьёнин
+  rotate: false
+  xy: 428, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Полевой медик
+  rotate: false
+  xy: 513, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Лекарь дивизии
+  rotate: false
+  xy: 598, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Отряд нинкэн
+  rotate: false
+  xy: 683, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Стая преследования
+  rotate: false
+  xy: 768, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Призыв гончих
+  rotate: false
+  xy: 853, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Группа кендзюцу
+  rotate: false
+  xy: 938, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Клинки чакры
+  rotate: false
+  xy: 3, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Нинтайдзюцу молнии
+  rotate: false
+  xy: 88, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Грозовой авангард
+  rotate: false
+  xy: 173, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Мастера огня
+  rotate: false
+  xy: 258, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Огненная завеса
+  rotate: false
+  xy: 343, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Скрытый дозор
+  rotate: false
+  xy: 428, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Мастера воды
+  rotate: false
+  xy: 513, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Дивизия проливов
+  rotate: false
+  xy: 598, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Отряд призыва
+  rotate: false
+  xy: 683, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Хранители природной энергии
+  rotate: false
+  xy: 768, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Дозор Хьюга
+  rotate: false
+  xy: 853, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Дозор Хьюга • элита
+  rotate: false
+  xy: 938, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Кукловоды Песка
+  rotate: false
+  xy: 3, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Кукловоды Песка • элита
+  rotate: false
+  xy: 88, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Мечники тумана
+  rotate: false
+  xy: 173, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Мечники тумана • элита
+  rotate: false
+  xy: 258, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Корпус взрыва
+  rotate: false
+  xy: 343, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Корпус взрыва • элита
+  rotate: false
+  xy: 428, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Гвардия молнии
+  rotate: false
+  xy: 513, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Гвардия молнии • элита
+  rotate: false
+  xy: 598, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Часовые ливня
+  rotate: false
+  xy: 683, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Часовые ливня • элита
+  rotate: false
+  xy: 768, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Ловчие Травы
+  rotate: false
+  xy: 853, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Ловчие Травы • элита
+  rotate: false
+  xy: 938, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Стражи великого древа
+  rotate: false
+  xy: 3, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Стражи великого древа • элита
+  rotate: false
+  xy: 88, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Группа резонанса
+  rotate: false
+  xy: 173, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Группа резонанса • элита
+  rotate: false
+  xy: 258, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Лекари источников
+  rotate: false
+  xy: 343, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Лекари источников • элита
+  rotate: false
+  xy: 428, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Стражи зимника
+  rotate: false
+  xy: 513, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Стражи зимника • элита
+  rotate: false
+  xy: 598, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Мастера узловых печатей
+  rotate: false
+  xy: 683, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Мастера узловых печатей • элита
+  rotate: false
+  xy: 768, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Крылья павлина
+  rotate: false
+  xy: 853, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Крылья павлина • элита
+  rotate: false
+  xy: 938, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Оружейники Такуми
+  rotate: false
+  xy: 3, 768
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Оружейники Такуми • элита
+  rotate: false
+  xy: 88, 768
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Ледяная стража
+  rotate: false
+  xy: 173, 768
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/AbsoluteUnits/Units/Ледяная стража • элита
+  rotate: false
+  xy: 258, 768
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Основатели
+  rotate: false
+  xy: 853, 258
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Строители
+  rotate: false
+  xy: 938, 258
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Речные мастера
+  rotate: false
+  xy: 3, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Командир дивизии
+  rotate: false
+  xy: 88, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Гэнин
+  rotate: false
+  xy: 173, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Тюнин
+  rotate: false
+  xy: 258, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Дзёнин
+  rotate: false
+  xy: 343, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Капитан АНБУ
+  rotate: false
+  xy: 428, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Следопыт
+  rotate: false
+  xy: 513, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Сенсор
+  rotate: false
+  xy: 598, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Искатель АНБУ
+  rotate: false
+  xy: 683, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Охотник за нукэнинами
+  rotate: false
+  xy: 768, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Метатели сюрикенов
+  rotate: false
+  xy: 853, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Отряд ниндзюцу
+  rotate: false
+  xy: 938, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Стихийная группа
+  rotate: false
+  xy: 3, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Мастера стихий
+  rotate: false
+  xy: 88, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Группа подрыва
+  rotate: false
+  xy: 173, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Разрушители барьеров
+  rotate: false
+  xy: 258, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Отряд фуиндзюцу
+  rotate: false
+  xy: 343, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Ирьёнин
+  rotate: false
+  xy: 428, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Полевой медик
+  rotate: false
+  xy: 513, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Лекарь дивизии
+  rotate: false
+  xy: 598, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Отряд нинкэн
+  rotate: false
+  xy: 683, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Стая преследования
+  rotate: false
+  xy: 768, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Призыв гончих
+  rotate: false
+  xy: 853, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Группа кендзюцу
+  rotate: false
+  xy: 938, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Клинки чакры
+  rotate: false
+  xy: 3, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Нинтайдзюцу молнии
+  rotate: false
+  xy: 88, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Грозовой авангард
+  rotate: false
+  xy: 173, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Мастера огня
+  rotate: false
+  xy: 258, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Огненная завеса
+  rotate: false
+  xy: 343, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Скрытый дозор
+  rotate: false
+  xy: 428, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Мастера воды
+  rotate: false
+  xy: 513, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Дивизия проливов
+  rotate: false
+  xy: 598, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Отряд призыва
+  rotate: false
+  xy: 683, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Хранители природной энергии
+  rotate: false
+  xy: 768, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Дозор Хьюга
+  rotate: false
+  xy: 853, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Дозор Хьюга • элита
+  rotate: false
+  xy: 938, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Кукловоды Песка
+  rotate: false
+  xy: 3, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Кукловоды Песка • элита
+  rotate: false
+  xy: 88, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Мечники тумана
+  rotate: false
+  xy: 173, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Мечники тумана • элита
+  rotate: false
+  xy: 258, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Корпус взрыва
+  rotate: false
+  xy: 343, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Корпус взрыва • элита
+  rotate: false
+  xy: 428, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Гвардия молнии
+  rotate: false
+  xy: 513, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Гвардия молнии • элита
+  rotate: false
+  xy: 598, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Часовые ливня
+  rotate: false
+  xy: 683, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Часовые ливня • элита
+  rotate: false
+  xy: 768, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Ловчие Травы
+  rotate: false
+  xy: 853, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Ловчие Травы • элита
+  rotate: false
+  xy: 938, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Стражи великого древа
+  rotate: false
+  xy: 3, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Стражи великого древа • элита
+  rotate: false
+  xy: 88, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Группа резонанса
+  rotate: false
+  xy: 173, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Группа резонанса • элита
+  rotate: false
+  xy: 258, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Лекари источников
+  rotate: false
+  xy: 343, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Лекари источников • элита
+  rotate: false
+  xy: 428, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Стражи зимника
+  rotate: false
+  xy: 513, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Стражи зимника • элита
+  rotate: false
+  xy: 598, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Мастера узловых печатей
+  rotate: false
+  xy: 683, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Мастера узловых печатей • элита
+  rotate: false
+  xy: 768, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Крылья павлина
+  rotate: false
+  xy: 853, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Крылья павлина • элита
+  rotate: false
+  xy: 938, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Оружейники Такуми
+  rotate: false
+  xy: 3, 768
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Оружейники Такуми • элита
+  rotate: false
+  xy: 88, 768
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Ледяная стража
+  rotate: false
+  xy: 173, 768
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/Ледяная стража • элита
+  rotate: false
+  xy: 258, 768
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/City center
+  rotate: false
+  xy: 343, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/City center-Союзы кланов
+  rotate: false
+  xy: 343, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/City center-Скрытые деревни
+  rotate: false
+  xy: 428, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/City center-Войны шиноби
+  rotate: false
+  xy: 513, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/City center-Век тайных техник
+  rotate: false
+  xy: 598, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/City center-Союзные силы
+  rotate: false
+  xy: 683, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Чакропроводящий металл
+  rotate: false
+  xy: 768, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Рис для онигири
+  rotate: false
+  xy: 853, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Целебные травы
+  rotate: false
+  xy: 938, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Шёлк для свитков
+  rotate: false
+  xy: 3, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Камни печатей
+  rotate: false
+  xy: 88, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Чернила мастеров
+  rotate: false
+  xy: 173, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Зимние плащи
+  rotate: false
+  xy: 258, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Храмовые благовония
+  rotate: false
+  xy: 343, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Сливовое вино
+  rotate: false
+  xy: 853, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Пряности для рамена
+  rotate: false
+  xy: 853, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Резные амулеты
+  rotate: false
+  xy: 88, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Гончие нинкэн
+  rotate: false
+  xy: 428, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Долина Завершения
+  rotate: false
+  xy: 513, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Лес смерти
+  rotate: false
+  xy: 598, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Ущелье Облачной Молнии
+  rotate: false
+  xy: 683, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Остров Черепаха
+  rotate: false
+  xy: 768, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/Пустыня Страны Ветра
+  rotate: false
+  xy: 853, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Основатели
+  rotate: false
+  xy: 853, 258
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Строители
+  rotate: false
+  xy: 938, 258
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Речные мастера
+  rotate: false
+  xy: 3, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Командир дивизии
+  rotate: false
+  xy: 88, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Гэнин
+  rotate: false
+  xy: 173, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Тюнин
+  rotate: false
+  xy: 258, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Дзёнин
+  rotate: false
+  xy: 343, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Капитан АНБУ
+  rotate: false
+  xy: 428, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Следопыт
+  rotate: false
+  xy: 513, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Сенсор
+  rotate: false
+  xy: 598, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Искатель АНБУ
+  rotate: false
+  xy: 683, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Охотник за нукэнинами
+  rotate: false
+  xy: 768, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Метатели сюрикенов
+  rotate: false
+  xy: 853, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Отряд ниндзюцу
+  rotate: false
+  xy: 938, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Стихийная группа
+  rotate: false
+  xy: 3, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Мастера стихий
+  rotate: false
+  xy: 88, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Группа подрыва
+  rotate: false
+  xy: 173, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Разрушители барьеров
+  rotate: false
+  xy: 258, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Отряд фуиндзюцу
+  rotate: false
+  xy: 343, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Ирьёнин
+  rotate: false
+  xy: 428, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Полевой медик
+  rotate: false
+  xy: 513, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Лекарь дивизии
+  rotate: false
+  xy: 598, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Отряд нинкэн
+  rotate: false
+  xy: 683, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Стая преследования
+  rotate: false
+  xy: 768, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Призыв гончих
+  rotate: false
+  xy: 853, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Группа кендзюцу
+  rotate: false
+  xy: 938, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Клинки чакры
+  rotate: false
+  xy: 3, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Нинтайдзюцу молнии
+  rotate: false
+  xy: 88, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Грозовой авангард
+  rotate: false
+  xy: 173, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Мастера огня
+  rotate: false
+  xy: 258, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Огненная завеса
+  rotate: false
+  xy: 343, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Скрытый дозор
+  rotate: false
+  xy: 428, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Мастера воды
+  rotate: false
+  xy: 513, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Дивизия проливов
+  rotate: false
+  xy: 598, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Отряд призыва
+  rotate: false
+  xy: 683, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Хранители природной энергии
+  rotate: false
+  xy: 768, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Дозор Хьюга
+  rotate: false
+  xy: 853, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Дозор Хьюга • элита
+  rotate: false
+  xy: 938, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Кукловоды Песка
+  rotate: false
+  xy: 3, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Кукловоды Песка • элита
+  rotate: false
+  xy: 88, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Мечники тумана
+  rotate: false
+  xy: 173, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Мечники тумана • элита
+  rotate: false
+  xy: 258, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Корпус взрыва
+  rotate: false
+  xy: 343, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Корпус взрыва • элита
+  rotate: false
+  xy: 428, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Гвардия молнии
+  rotate: false
+  xy: 513, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Гвардия молнии • элита
+  rotate: false
+  xy: 598, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Часовые ливня
+  rotate: false
+  xy: 683, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Часовые ливня • элита
+  rotate: false
+  xy: 768, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Ловчие Травы
+  rotate: false
+  xy: 853, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Ловчие Травы • элита
+  rotate: false
+  xy: 938, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Стражи великого древа
+  rotate: false
+  xy: 3, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Стражи великого древа • элита
+  rotate: false
+  xy: 88, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Группа резонанса
+  rotate: false
+  xy: 173, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Группа резонанса • элита
+  rotate: false
+  xy: 258, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Лекари источников
+  rotate: false
+  xy: 343, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Лекари источников • элита
+  rotate: false
+  xy: 428, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Стражи зимника
+  rotate: false
+  xy: 513, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Стражи зимника • элита
+  rotate: false
+  xy: 598, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Мастера узловых печатей
+  rotate: false
+  xy: 683, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Мастера узловых печатей • элита
+  rotate: false
+  xy: 768, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Крылья павлина
+  rotate: false
+  xy: 853, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Крылья павлина • элита
+  rotate: false
+  xy: 938, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Оружейники Такуми
+  rotate: false
+  xy: 3, 768
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Оружейники Такуми • элита
+  rotate: false
+  xy: 88, 768
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Ледяная стража
+  rotate: false
+  xy: 173, 768
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/Ледяная стража • элита
+  rotate: false
+  xy: 258, 768
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/City center
+  rotate: false
+  xy: 343, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/City center-Союзы кланов
+  rotate: false
+  xy: 343, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/City center-Скрытые деревни
+  rotate: false
+  xy: 428, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/City center-Войны шиноби
+  rotate: false
+  xy: 513, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/City center-Век тайных техник
+  rotate: false
+  xy: 598, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/City center-Союзные силы
+  rotate: false
+  xy: 683, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Чакропроводящий металл
+  rotate: false
+  xy: 768, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Рис для онигири
+  rotate: false
+  xy: 853, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Целебные травы
+  rotate: false
+  xy: 938, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Шёлк для свитков
+  rotate: false
+  xy: 3, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Камни печатей
+  rotate: false
+  xy: 88, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Чернила мастеров
+  rotate: false
+  xy: 173, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Зимние плащи
+  rotate: false
+  xy: 258, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Храмовые благовония
+  rotate: false
+  xy: 343, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Сливовое вино
+  rotate: false
+  xy: 853, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Пряности для рамена
+  rotate: false
+  xy: 853, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Резные амулеты
+  rotate: false
+  xy: 88, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Гончие нинкэн
+  rotate: false
+  xy: 428, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Долина Завершения
+  rotate: false
+  xy: 513, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Лес смерти
+  rotate: false
+  xy: 598, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Ущелье Облачной Молнии
+  rotate: false
+  xy: 683, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Остров Черепаха
+  rotate: false
+  xy: 768, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/Пустыня Страны Ветра
+  rotate: false
+  xy: 853, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Основатели
+  rotate: false
+  xy: 853, 258
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Строители
+  rotate: false
+  xy: 938, 258
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Речные мастера
+  rotate: false
+  xy: 3, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Командир дивизии
+  rotate: false
+  xy: 88, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Гэнин
+  rotate: false
+  xy: 173, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Тюнин
+  rotate: false
+  xy: 258, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Дзёнин
+  rotate: false
+  xy: 343, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Капитан АНБУ
+  rotate: false
+  xy: 428, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Следопыт
+  rotate: false
+  xy: 513, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Сенсор
+  rotate: false
+  xy: 598, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Искатель АНБУ
+  rotate: false
+  xy: 683, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Охотник за нукэнинами
+  rotate: false
+  xy: 768, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Метатели сюрикенов
+  rotate: false
+  xy: 853, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Отряд ниндзюцу
+  rotate: false
+  xy: 938, 343
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Стихийная группа
+  rotate: false
+  xy: 3, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Мастера стихий
+  rotate: false
+  xy: 88, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Группа подрыва
+  rotate: false
+  xy: 173, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Разрушители барьеров
+  rotate: false
+  xy: 258, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Отряд фуиндзюцу
+  rotate: false
+  xy: 343, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Ирьёнин
+  rotate: false
+  xy: 428, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Полевой медик
+  rotate: false
+  xy: 513, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Лекарь дивизии
+  rotate: false
+  xy: 598, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Отряд нинкэн
+  rotate: false
+  xy: 683, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Стая преследования
+  rotate: false
+  xy: 768, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Призыв гончих
+  rotate: false
+  xy: 853, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Группа кендзюцу
+  rotate: false
+  xy: 938, 428
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Клинки чакры
+  rotate: false
+  xy: 3, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Нинтайдзюцу молнии
+  rotate: false
+  xy: 88, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Грозовой авангард
+  rotate: false
+  xy: 173, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Мастера огня
+  rotate: false
+  xy: 258, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Огненная завеса
+  rotate: false
+  xy: 343, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Скрытый дозор
+  rotate: false
+  xy: 428, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Мастера воды
+  rotate: false
+  xy: 513, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Дивизия проливов
+  rotate: false
+  xy: 598, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Отряд призыва
+  rotate: false
+  xy: 683, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Хранители природной энергии
+  rotate: false
+  xy: 768, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Дозор Хьюга
+  rotate: false
+  xy: 853, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Дозор Хьюга • элита
+  rotate: false
+  xy: 938, 513
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Кукловоды Песка
+  rotate: false
+  xy: 3, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Кукловоды Песка • элита
+  rotate: false
+  xy: 88, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Мечники тумана
+  rotate: false
+  xy: 173, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Мечники тумана • элита
+  rotate: false
+  xy: 258, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Корпус взрыва
+  rotate: false
+  xy: 343, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Корпус взрыва • элита
+  rotate: false
+  xy: 428, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Гвардия молнии
+  rotate: false
+  xy: 513, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Гвардия молнии • элита
+  rotate: false
+  xy: 598, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Часовые ливня
+  rotate: false
+  xy: 683, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Часовые ливня • элита
+  rotate: false
+  xy: 768, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Ловчие Травы
+  rotate: false
+  xy: 853, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Ловчие Травы • элита
+  rotate: false
+  xy: 938, 598
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Стражи великого древа
+  rotate: false
+  xy: 3, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Стражи великого древа • элита
+  rotate: false
+  xy: 88, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Группа резонанса
+  rotate: false
+  xy: 173, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Группа резонанса • элита
+  rotate: false
+  xy: 258, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Лекари источников
+  rotate: false
+  xy: 343, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Лекари источников • элита
+  rotate: false
+  xy: 428, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Стражи зимника
+  rotate: false
+  xy: 513, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Стражи зимника • элита
+  rotate: false
+  xy: 598, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Мастера узловых печатей
+  rotate: false
+  xy: 683, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Мастера узловых печатей • элита
+  rotate: false
+  xy: 768, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Крылья павлина
+  rotate: false
+  xy: 853, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Крылья павлина • элита
+  rotate: false
+  xy: 938, 683
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Оружейники Такуми
+  rotate: false
+  xy: 3, 768
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Оружейники Такуми • элита
+  rotate: false
+  xy: 88, 768
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Ледяная стража
+  rotate: false
+  xy: 173, 768
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Units/Ледяная стража • элита
+  rotate: false
+  xy: 258, 768
+  size: 77, 65
+  orig: 77, 65
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Tiles/City center
+  rotate: false
+  xy: 343, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Tiles/City center-Союзы кланов
+  rotate: false
+  xy: 343, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Tiles/City center-Скрытые деревни
+  rotate: false
+  xy: 428, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Tiles/City center-Войны шиноби
+  rotate: false
+  xy: 513, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Tiles/City center-Век тайных техник
+  rotate: false
+  xy: 598, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Tiles/City center-Союзные силы
+  rotate: false
+  xy: 683, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Tiles/Чакропроводящий металл
+  rotate: false
+  xy: 768, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Tiles/Рис для онигири
+  rotate: false
+  xy: 853, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Tiles/Целебные травы
+  rotate: false
+  xy: 938, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Tiles/Шёлк для свитков
+  rotate: false
+  xy: 3, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Tiles/Камни печатей
+  rotate: false
+  xy: 88, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Tiles/Чернила мастеров
+  rotate: false
+  xy: 173, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Tiles/Зимние плащи
+  rotate: false
+  xy: 258, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Tiles/Храмовые благовония
+  rotate: false
+  xy: 343, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Tiles/Сливовое вино
+  rotate: false
+  xy: 853, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Tiles/Пряности для рамена
+  rotate: false
+  xy: 853, 768
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Tiles/Резные амулеты
+  rotate: false
+  xy: 88, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Tiles/Гончие нинкэн
+  rotate: false
+  xy: 428, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Tiles/Долина Завершения
+  rotate: false
+  xy: 513, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Tiles/Лес смерти
+  rotate: false
+  xy: 598, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Tiles/Ущелье Облачной Молнии
+  rotate: false
+  xy: 683, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Tiles/Остров Черепаха
+  rotate: false
+  xy: 768, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+TileSets/Minimal/Tiles/Пустыня Страны Ветра
+  rotate: false
+  xy: 853, 853
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1

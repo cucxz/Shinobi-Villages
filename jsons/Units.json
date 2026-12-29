@@ -1,0 +1,1010 @@
+[
+  {
+    "name": "Основатели",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": 95,
+    "uniques": [
+      "Founds a new city <by consuming this unit>",
+      "Excess Food converted to Production when under construction",
+      "Requires at least [2] population"
+    ],
+    "requiredTech": "Обет клана"
+  },
+  {
+    "name": "Строители",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": 55,
+    "uniques": [
+      "Can build [Land] improvements on tiles",
+      "Automation is a primary action"
+    ],
+    "requiredTech": "Обет клана"
+  },
+  {
+    "name": "Речные мастера",
+    "unitType": "Civilian Water",
+    "movement": 4,
+    "cost": 35,
+    "uniques": [
+      "May create improvements on water resources",
+      "Uncapturable",
+      "Automation is a primary action"
+    ],
+    "requiredTech": "Хождение по воде"
+  },
+  {
+    "name": "Командир дивизии",
+    "unitType": "Civilian",
+    "movement": 3,
+    "cost": 0,
+    "uniques": [
+      "[+15]% Strength bonus for [{Military} {Land}] units within [2] tiles",
+      "Can be earned through combat <for [Land] units>",
+      "Is part of Great Person group [General]",
+      "Great Person - [War]",
+      "Unbuildable",
+      "Uncapturable"
+    ]
+  },
+  {
+    "name": "Гэнин",
+    "unitType": "Sword",
+    "movement": 2,
+    "cost": 35,
+    "uniques": [],
+    "requiredTech": "Обет клана",
+    "strength": 8,
+    "attackSound": "nonmetalhit",
+    "upgradesTo": "Тюнин",
+    "obsoleteTech": "Экзамен на тюнина"
+  },
+  {
+    "name": "Тюнин",
+    "unitType": "Sword",
+    "movement": 2,
+    "cost": 80,
+    "uniques": [],
+    "requiredTech": "Экзамен на тюнина",
+    "strength": 16,
+    "attackSound": "nonmetalhit",
+    "upgradesTo": "Дзёнин",
+    "obsoleteTech": "Школа дзёнинов"
+  },
+  {
+    "name": "Дзёнин",
+    "unitType": "Sword",
+    "movement": 3,
+    "cost": 165,
+    "uniques": [],
+    "requiredTech": "Школа дзёнинов",
+    "strength": 29,
+    "attackSound": "nonmetalhit",
+    "upgradesTo": "Капитан АНБУ",
+    "obsoleteTech": "Секретные техники кланов"
+  },
+  {
+    "name": "Капитан АНБУ",
+    "unitType": "Sword",
+    "movement": 3,
+    "cost": 280,
+    "uniques": [
+      "Ignores Zone of Control"
+    ],
+    "requiredTech": "Секретные техники кланов",
+    "strength": 45,
+    "attackSound": "nonmetalhit",
+    "requiredResource": "Чакра"
+  },
+  {
+    "name": "Следопыт",
+    "unitType": "Scout",
+    "movement": 3,
+    "cost": 27,
+    "uniques": [
+      "Ignores terrain cost",
+      "[+1] Sight",
+      "Never appears as a Barbarian unit"
+    ],
+    "requiredTech": "Обет клана",
+    "strength": 5,
+    "attackSound": "nonmetalhit",
+    "upgradesTo": "Сенсор",
+    "obsoleteTech": "Хождение по воде"
+  },
+  {
+    "name": "Сенсор",
+    "unitType": "Scout",
+    "movement": 3,
+    "cost": 65,
+    "uniques": [
+      "Ignores terrain cost",
+      "[+2] Sight",
+      "Can see over obstacles"
+    ],
+    "requiredTech": "Хождение по воде",
+    "strength": 11,
+    "attackSound": "nonmetalhit",
+    "upgradesTo": "Искатель АНБУ",
+    "obsoleteTech": "Сенсорика"
+  },
+  {
+    "name": "Искатель АНБУ",
+    "unitType": "Scout",
+    "movement": 4,
+    "cost": 155,
+    "uniques": [
+      "Ignores terrain cost",
+      "[+2] Sight",
+      "Can see over obstacles"
+    ],
+    "requiredTech": "Сенсорика",
+    "strength": 23,
+    "attackSound": "nonmetalhit",
+    "upgradesTo": "Охотник за нукэнинами",
+    "obsoleteTech": "Секретные техники кланов"
+  },
+  {
+    "name": "Охотник за нукэнинами",
+    "unitType": "Scout",
+    "movement": 4,
+    "cost": 255,
+    "uniques": [
+      "Ignores terrain cost",
+      "[+2] Sight",
+      "Can see over obstacles",
+      "Ignores Zone of Control"
+    ],
+    "requiredTech": "Секретные техники кланов",
+    "strength": 38,
+    "attackSound": "nonmetalhit"
+  },
+  {
+    "name": "Метатели сюрикенов",
+    "unitType": "Archery",
+    "movement": 2,
+    "cost": 43,
+    "uniques": [],
+    "requiredTech": "Сюрикендзюцу",
+    "strength": 6,
+    "attackSound": "nonmetalhit",
+    "rangedStrength": 9,
+    "range": 2,
+    "upgradesTo": "Отряд ниндзюцу",
+    "obsoleteTech": "Гэндзюцу"
+  },
+  {
+    "name": "Отряд ниндзюцу",
+    "unitType": "Archery",
+    "movement": 2,
+    "cost": 78,
+    "uniques": [],
+    "requiredTech": "Гэндзюцу",
+    "strength": 10,
+    "attackSound": "nonmetalhit",
+    "rangedStrength": 16,
+    "range": 2,
+    "upgradesTo": "Стихийная группа",
+    "obsoleteTech": "Футон"
+  },
+  {
+    "name": "Стихийная группа",
+    "unitType": "Archery",
+    "movement": 2,
+    "cost": 130,
+    "uniques": [],
+    "requiredTech": "Футон",
+    "strength": 16,
+    "attackSound": "nonmetalhit",
+    "rangedStrength": 24,
+    "range": 2,
+    "upgradesTo": "Мастера стихий",
+    "obsoleteTech": "Секретные техники кланов"
+  },
+  {
+    "name": "Мастера стихий",
+    "unitType": "Archery",
+    "movement": 2,
+    "cost": 270,
+    "uniques": [],
+    "requiredTech": "Секретные техники кланов",
+    "strength": 26,
+    "attackSound": "nonmetalhit",
+    "rangedStrength": 41,
+    "range": 2
+  },
+  {
+    "name": "Группа подрыва",
+    "unitType": "Siege",
+    "movement": 2,
+    "cost": 72,
+    "uniques": [
+      "[+100]% Strength <vs cities> <when attacking>"
+    ],
+    "requiredTech": "Взрывные печати",
+    "strength": 8,
+    "attackSound": "nonmetalhit",
+    "rangedStrength": 12,
+    "range": 2,
+    "upgradesTo": "Разрушители барьеров",
+    "obsoleteTech": "Барьерные техники"
+  },
+  {
+    "name": "Разрушители барьеров",
+    "unitType": "Siege",
+    "movement": 2,
+    "cost": 148,
+    "uniques": [
+      "[+110]% Strength <vs cities> <when attacking>"
+    ],
+    "requiredTech": "Барьерные техники",
+    "strength": 15,
+    "attackSound": "nonmetalhit",
+    "rangedStrength": 22,
+    "range": 2,
+    "upgradesTo": "Отряд фуиндзюцу",
+    "obsoleteTech": "Печать Восьми Триграмм"
+  },
+  {
+    "name": "Отряд фуиндзюцу",
+    "unitType": "Siege",
+    "movement": 2,
+    "cost": 285,
+    "uniques": [
+      "[+100]% Strength <vs cities> <when attacking>"
+    ],
+    "requiredTech": "Печать Восьми Триграмм",
+    "strength": 22,
+    "attackSound": "nonmetalhit",
+    "rangedStrength": 36,
+    "range": 3,
+    "requiredResource": "Чакра"
+  },
+  {
+    "name": "Ирьёнин",
+    "unitType": "Sword",
+    "movement": 3,
+    "cost": 75,
+    "uniques": [
+      "All adjacent units heal [8] HP when healing"
+    ],
+    "requiredTech": "Ирьёниндзюцу",
+    "strength": 11,
+    "attackSound": "nonmetalhit",
+    "upgradesTo": "Полевой медик",
+    "obsoleteTech": "Школа дзёнинов"
+  },
+  {
+    "name": "Полевой медик",
+    "unitType": "Sword",
+    "movement": 3,
+    "cost": 155,
+    "uniques": [
+      "All adjacent units heal [12] HP when healing"
+    ],
+    "requiredTech": "Школа дзёнинов",
+    "strength": 24,
+    "attackSound": "nonmetalhit",
+    "upgradesTo": "Лекарь дивизии",
+    "obsoleteTech": "Природная энергия"
+  },
+  {
+    "name": "Лекарь дивизии",
+    "unitType": "Sword",
+    "movement": 3,
+    "cost": 260,
+    "uniques": [
+      "All adjacent units heal [15] HP when healing"
+    ],
+    "requiredTech": "Природная энергия",
+    "strength": 37,
+    "attackSound": "nonmetalhit"
+  },
+  {
+    "name": "Отряд нинкэн",
+    "unitType": "Scout",
+    "movement": 4,
+    "cost": 65,
+    "uniques": [
+      "Can move after attacking"
+    ],
+    "requiredTech": "Тайдзюцу",
+    "strength": 14,
+    "attackSound": "nonmetalhit",
+    "upgradesTo": "Стая преследования",
+    "requiredResource": "Гончие нинкэн",
+    "obsoleteTech": "Штаб дивизий"
+  },
+  {
+    "name": "Стая преследования",
+    "unitType": "Scout",
+    "movement": 4,
+    "cost": 128,
+    "uniques": [
+      "Can move after attacking"
+    ],
+    "requiredTech": "Штаб дивизий",
+    "strength": 24,
+    "attackSound": "nonmetalhit",
+    "upgradesTo": "Призыв гончих",
+    "requiredResource": "Гончие нинкэн",
+    "obsoleteTech": "Договор призыва"
+  },
+  {
+    "name": "Призыв гончих",
+    "unitType": "Scout",
+    "movement": 5,
+    "cost": 220,
+    "uniques": [
+      "Can move after attacking",
+      "[+1] Sight"
+    ],
+    "requiredTech": "Договор призыва",
+    "strength": 36,
+    "attackSound": "nonmetalhit",
+    "requiredResource": "Гончие нинкэн"
+  },
+  {
+    "name": "Группа кендзюцу",
+    "unitType": "Sword",
+    "movement": 2,
+    "cost": 65,
+    "uniques": [],
+    "requiredTech": "Тайдзюцу",
+    "strength": 17,
+    "attackSound": "nonmetalhit",
+    "upgradesTo": "Клинки чакры",
+    "requiredResource": "Чакропроводящий металл",
+    "obsoleteTech": "Райтон"
+  },
+  {
+    "name": "Клинки чакры",
+    "unitType": "Sword",
+    "movement": 3,
+    "cost": 135,
+    "uniques": [],
+    "requiredTech": "Райтон",
+    "strength": 26,
+    "attackSound": "nonmetalhit",
+    "upgradesTo": "Нинтайдзюцу молнии",
+    "requiredResource": "Чакропроводящий металл",
+    "obsoleteTech": "Нинтайдзюцу"
+  },
+  {
+    "name": "Нинтайдзюцу молнии",
+    "unitType": "Sword",
+    "movement": 3,
+    "cost": 205,
+    "uniques": [],
+    "requiredTech": "Нинтайдзюцу",
+    "strength": 36,
+    "attackSound": "nonmetalhit",
+    "upgradesTo": "Грозовой авангард",
+    "requiredResource": "Чакропроводящий металл",
+    "obsoleteTech": "Объединённое командование"
+  },
+  {
+    "name": "Грозовой авангард",
+    "unitType": "Sword",
+    "movement": 3,
+    "cost": 355,
+    "uniques": [
+      "Consumes [1] [Чакра]"
+    ],
+    "requiredTech": "Объединённое командование",
+    "strength": 54,
+    "attackSound": "nonmetalhit",
+    "requiredResource": "Чакропроводящий металл"
+  },
+  {
+    "name": "Мастера огня",
+    "unitType": "Archery",
+    "movement": 2,
+    "cost": 115,
+    "uniques": [
+      "[+25]% Strength <when attacking>"
+    ],
+    "requiredTech": "Катон",
+    "strength": 13,
+    "attackSound": "nonmetalhit",
+    "rangedStrength": 22,
+    "range": 2,
+    "upgradesTo": "Огненная завеса",
+    "requiredResource": "Чакра",
+    "obsoleteTech": "Сэндзюцу"
+  },
+  {
+    "name": "Огненная завеса",
+    "unitType": "Archery",
+    "movement": 2,
+    "cost": 235,
+    "uniques": [
+      "[+25]% Strength <when attacking>"
+    ],
+    "requiredTech": "Сэндзюцу",
+    "strength": 24,
+    "attackSound": "nonmetalhit",
+    "rangedStrength": 35,
+    "range": 2,
+    "requiredResource": "Чакра"
+  },
+  {
+    "name": "Скрытый дозор",
+    "unitType": "Melee Water",
+    "movement": 4,
+    "cost": 62,
+    "uniques": [],
+    "requiredTech": "Хождение по воде",
+    "strength": 15,
+    "attackSound": "nonmetalhit",
+    "upgradesTo": "Мастера воды",
+    "obsoleteTech": "Суйтон"
+  },
+  {
+    "name": "Мастера воды",
+    "unitType": "Melee Water",
+    "movement": 5,
+    "cost": 124,
+    "uniques": [],
+    "requiredTech": "Суйтон",
+    "strength": 26,
+    "attackSound": "nonmetalhit",
+    "upgradesTo": "Дивизия проливов",
+    "obsoleteTech": "Договор призыва"
+  },
+  {
+    "name": "Дивизия проливов",
+    "unitType": "Melee Water",
+    "movement": 6,
+    "cost": 230,
+    "uniques": [],
+    "requiredTech": "Договор призыва",
+    "strength": 43,
+    "attackSound": "nonmetalhit"
+  },
+  {
+    "name": "Отряд призыва",
+    "unitType": "Sword",
+    "movement": 2,
+    "cost": 245,
+    "uniques": [
+      "[+35]% Strength <vs cities> <when attacking>"
+    ],
+    "requiredTech": "Договор призыва",
+    "strength": 40,
+    "attackSound": "nonmetalhit",
+    "upgradesTo": "Хранители природной энергии",
+    "requiredResource": "Чакра",
+    "obsoleteTech": "Природная энергия"
+  },
+  {
+    "name": "Хранители природной энергии",
+    "unitType": "Sword",
+    "movement": 3,
+    "cost": 380,
+    "uniques": [
+      "Consumes [2] [Чакра]",
+      "[+10] HP when healing"
+    ],
+    "requiredTech": "Природная энергия",
+    "strength": 57,
+    "attackSound": "nonmetalhit"
+  },
+  {
+    "name": "Дозор Хьюга",
+    "unitType": "Scout",
+    "movement": 3,
+    "cost": 65,
+    "uniques": [
+      "Ignores terrain cost",
+      "[+2] Sight",
+      "Can see over obstacles",
+      "[+1] Sight"
+    ],
+    "requiredTech": "Хождение по воде",
+    "strength": 13,
+    "attackSound": "nonmetalhit",
+    "upgradesTo": "Искатель АНБУ",
+    "obsoleteTech": "Сенсорика",
+    "uniqueTo": "Коноха",
+    "replaces": "Сенсор"
+  },
+  {
+    "name": "Дозор Хьюга • элита",
+    "unitType": "Scout",
+    "movement": 4,
+    "cost": 255,
+    "uniques": [
+      "Ignores terrain cost",
+      "[+2] Sight",
+      "Can see over obstacles",
+      "Ignores Zone of Control",
+      "[+1] Sight"
+    ],
+    "requiredTech": "Секретные техники кланов",
+    "strength": 41,
+    "attackSound": "nonmetalhit",
+    "uniqueTo": "Коноха",
+    "replaces": "Охотник за нукэнинами"
+  },
+  {
+    "name": "Кукловоды Песка",
+    "unitType": "Archery",
+    "movement": 2,
+    "cost": 78,
+    "uniques": [
+      "Can move after attacking"
+    ],
+    "requiredTech": "Гэндзюцу",
+    "strength": 12,
+    "attackSound": "nonmetalhit",
+    "rangedStrength": 17,
+    "range": 2,
+    "upgradesTo": "Стихийная группа",
+    "obsoleteTech": "Футон",
+    "uniqueTo": "Суна",
+    "replaces": "Отряд ниндзюцу"
+  },
+  {
+    "name": "Кукловоды Песка • элита",
+    "unitType": "Archery",
+    "movement": 2,
+    "cost": 270,
+    "uniques": [
+      "Can move after attacking"
+    ],
+    "requiredTech": "Секретные техники кланов",
+    "strength": 29,
+    "attackSound": "nonmetalhit",
+    "rangedStrength": 43,
+    "range": 2,
+    "uniqueTo": "Суна",
+    "replaces": "Мастера стихий"
+  },
+  {
+    "name": "Мечники тумана",
+    "unitType": "Sword",
+    "movement": 2,
+    "cost": 80,
+    "uniques": [
+      "[+20]% Strength <when attacking>"
+    ],
+    "requiredTech": "Экзамен на тюнина",
+    "strength": 18,
+    "attackSound": "nonmetalhit",
+    "upgradesTo": "Дзёнин",
+    "obsoleteTech": "Школа дзёнинов",
+    "uniqueTo": "Кири",
+    "replaces": "Тюнин"
+  },
+  {
+    "name": "Мечники тумана • элита",
+    "unitType": "Sword",
+    "movement": 3,
+    "cost": 280,
+    "uniques": [
+      "Ignores Zone of Control",
+      "[+20]% Strength <when attacking>"
+    ],
+    "requiredTech": "Секретные техники кланов",
+    "strength": 48,
+    "attackSound": "nonmetalhit",
+    "requiredResource": "Чакра",
+    "uniqueTo": "Кири",
+    "replaces": "Капитан АНБУ"
+  },
+  {
+    "name": "Корпус взрыва",
+    "unitType": "Siege",
+    "movement": 2,
+    "cost": 72,
+    "uniques": [
+      "[+100]% Strength <vs cities> <when attacking>",
+      "[+40]% Strength <vs cities> <when attacking>"
+    ],
+    "requiredTech": "Взрывные печати",
+    "strength": 10,
+    "attackSound": "nonmetalhit",
+    "rangedStrength": 13,
+    "range": 2,
+    "upgradesTo": "Разрушители барьеров",
+    "obsoleteTech": "Барьерные техники",
+    "uniqueTo": "Ива",
+    "replaces": "Группа подрыва"
+  },
+  {
+    "name": "Корпус взрыва • элита",
+    "unitType": "Siege",
+    "movement": 2,
+    "cost": 285,
+    "uniques": [
+      "[+100]% Strength <vs cities> <when attacking>",
+      "[+40]% Strength <vs cities> <when attacking>"
+    ],
+    "requiredTech": "Печать Восьми Триграмм",
+    "strength": 25,
+    "attackSound": "nonmetalhit",
+    "rangedStrength": 38,
+    "range": 3,
+    "requiredResource": "Чакра",
+    "uniqueTo": "Ива",
+    "replaces": "Отряд фуиндзюцу"
+  },
+  {
+    "name": "Гвардия молнии",
+    "unitType": "Sword",
+    "movement": 2,
+    "cost": 80,
+    "uniques": [
+      "[+1] Movement"
+    ],
+    "requiredTech": "Экзамен на тюнина",
+    "strength": 18,
+    "attackSound": "nonmetalhit",
+    "upgradesTo": "Дзёнин",
+    "obsoleteTech": "Школа дзёнинов",
+    "uniqueTo": "Кумо",
+    "replaces": "Тюнин"
+  },
+  {
+    "name": "Гвардия молнии • элита",
+    "unitType": "Sword",
+    "movement": 3,
+    "cost": 280,
+    "uniques": [
+      "Ignores Zone of Control",
+      "[+1] Movement"
+    ],
+    "requiredTech": "Секретные техники кланов",
+    "strength": 48,
+    "attackSound": "nonmetalhit",
+    "requiredResource": "Чакра",
+    "uniqueTo": "Кумо",
+    "replaces": "Капитан АНБУ"
+  },
+  {
+    "name": "Часовые ливня",
+    "unitType": "Scout",
+    "movement": 3,
+    "cost": 65,
+    "uniques": [
+      "Ignores terrain cost",
+      "[+2] Sight",
+      "Can see over obstacles",
+      "[+25]% Strength <when defending>"
+    ],
+    "requiredTech": "Хождение по воде",
+    "strength": 13,
+    "attackSound": "nonmetalhit",
+    "upgradesTo": "Искатель АНБУ",
+    "obsoleteTech": "Сенсорика",
+    "uniqueTo": "Амэ",
+    "replaces": "Сенсор"
+  },
+  {
+    "name": "Часовые ливня • элита",
+    "unitType": "Scout",
+    "movement": 4,
+    "cost": 255,
+    "uniques": [
+      "Ignores terrain cost",
+      "[+2] Sight",
+      "Can see over obstacles",
+      "Ignores Zone of Control",
+      "[+25]% Strength <when defending>"
+    ],
+    "requiredTech": "Секретные техники кланов",
+    "strength": 41,
+    "attackSound": "nonmetalhit",
+    "uniqueTo": "Амэ",
+    "replaces": "Охотник за нукэнинами"
+  },
+  {
+    "name": "Ловчие Травы",
+    "unitType": "Scout",
+    "movement": 3,
+    "cost": 65,
+    "uniques": [
+      "Ignores terrain cost",
+      "[+2] Sight",
+      "Can see over obstacles",
+      "Ignores Zone of Control"
+    ],
+    "requiredTech": "Хождение по воде",
+    "strength": 13,
+    "attackSound": "nonmetalhit",
+    "upgradesTo": "Искатель АНБУ",
+    "obsoleteTech": "Сенсорика",
+    "uniqueTo": "Куса",
+    "replaces": "Сенсор"
+  },
+  {
+    "name": "Ловчие Травы • элита",
+    "unitType": "Scout",
+    "movement": 4,
+    "cost": 255,
+    "uniques": [
+      "Ignores terrain cost",
+      "[+2] Sight",
+      "Can see over obstacles",
+      "Ignores Zone of Control",
+      "Ignores Zone of Control"
+    ],
+    "requiredTech": "Секретные техники кланов",
+    "strength": 41,
+    "attackSound": "nonmetalhit",
+    "uniqueTo": "Куса",
+    "replaces": "Охотник за нукэнинами"
+  },
+  {
+    "name": "Стражи великого древа",
+    "unitType": "Sword",
+    "movement": 2,
+    "cost": 80,
+    "uniques": [
+      "[+10] HP when healing"
+    ],
+    "requiredTech": "Экзамен на тюнина",
+    "strength": 18,
+    "attackSound": "nonmetalhit",
+    "upgradesTo": "Дзёнин",
+    "obsoleteTech": "Школа дзёнинов",
+    "uniqueTo": "Таки",
+    "replaces": "Тюнин"
+  },
+  {
+    "name": "Стражи великого древа • элита",
+    "unitType": "Sword",
+    "movement": 3,
+    "cost": 280,
+    "uniques": [
+      "Ignores Zone of Control",
+      "[+10] HP when healing"
+    ],
+    "requiredTech": "Секретные техники кланов",
+    "strength": 48,
+    "attackSound": "nonmetalhit",
+    "requiredResource": "Чакра",
+    "uniqueTo": "Таки",
+    "replaces": "Капитан АНБУ"
+  },
+  {
+    "name": "Группа резонанса",
+    "unitType": "Archery",
+    "movement": 2,
+    "cost": 78,
+    "uniques": [
+      "[+25]% Strength <vs [Melee] units>"
+    ],
+    "requiredTech": "Гэндзюцу",
+    "strength": 12,
+    "attackSound": "nonmetalhit",
+    "rangedStrength": 17,
+    "range": 2,
+    "upgradesTo": "Стихийная группа",
+    "obsoleteTech": "Футон",
+    "uniqueTo": "Ото",
+    "replaces": "Отряд ниндзюцу"
+  },
+  {
+    "name": "Группа резонанса • элита",
+    "unitType": "Archery",
+    "movement": 2,
+    "cost": 270,
+    "uniques": [
+      "[+25]% Strength <vs [Melee] units>"
+    ],
+    "requiredTech": "Секретные техники кланов",
+    "strength": 29,
+    "attackSound": "nonmetalhit",
+    "rangedStrength": 43,
+    "range": 2,
+    "uniqueTo": "Ото",
+    "replaces": "Мастера стихий"
+  },
+  {
+    "name": "Лекари источников",
+    "unitType": "Sword",
+    "movement": 3,
+    "cost": 75,
+    "uniques": [
+      "All adjacent units heal [8] HP when healing",
+      "All adjacent units heal [5] HP when healing"
+    ],
+    "requiredTech": "Ирьёниндзюцу",
+    "strength": 13,
+    "attackSound": "nonmetalhit",
+    "upgradesTo": "Полевой медик",
+    "obsoleteTech": "Школа дзёнинов",
+    "uniqueTo": "Югакурэ",
+    "replaces": "Ирьёнин"
+  },
+  {
+    "name": "Лекари источников • элита",
+    "unitType": "Sword",
+    "movement": 3,
+    "cost": 260,
+    "uniques": [
+      "All adjacent units heal [15] HP when healing",
+      "All adjacent units heal [5] HP when healing"
+    ],
+    "requiredTech": "Природная энергия",
+    "strength": 40,
+    "attackSound": "nonmetalhit",
+    "uniqueTo": "Югакурэ",
+    "replaces": "Лекарь дивизии"
+  },
+  {
+    "name": "Стражи зимника",
+    "unitType": "Sword",
+    "movement": 2,
+    "cost": 80,
+    "uniques": [
+      "[+30]% Strength <when defending>"
+    ],
+    "requiredTech": "Экзамен на тюнина",
+    "strength": 18,
+    "attackSound": "nonmetalhit",
+    "upgradesTo": "Дзёнин",
+    "obsoleteTech": "Школа дзёнинов",
+    "uniqueTo": "Симогакурэ",
+    "replaces": "Тюнин"
+  },
+  {
+    "name": "Стражи зимника • элита",
+    "unitType": "Sword",
+    "movement": 3,
+    "cost": 280,
+    "uniques": [
+      "Ignores Zone of Control",
+      "[+30]% Strength <when defending>"
+    ],
+    "requiredTech": "Секретные техники кланов",
+    "strength": 48,
+    "attackSound": "nonmetalhit",
+    "requiredResource": "Чакра",
+    "uniqueTo": "Симогакурэ",
+    "replaces": "Капитан АНБУ"
+  },
+  {
+    "name": "Мастера узловых печатей",
+    "unitType": "Siege",
+    "movement": 2,
+    "cost": 72,
+    "uniques": [
+      "[+100]% Strength <vs cities> <when attacking>",
+      "[+25]% Strength <when defending>"
+    ],
+    "requiredTech": "Взрывные печати",
+    "strength": 10,
+    "attackSound": "nonmetalhit",
+    "rangedStrength": 13,
+    "range": 2,
+    "upgradesTo": "Разрушители барьеров",
+    "obsoleteTech": "Барьерные техники",
+    "uniqueTo": "Удзусио",
+    "replaces": "Группа подрыва"
+  },
+  {
+    "name": "Мастера узловых печатей • элита",
+    "unitType": "Siege",
+    "movement": 2,
+    "cost": 285,
+    "uniques": [
+      "[+100]% Strength <vs cities> <when attacking>",
+      "[+25]% Strength <when defending>"
+    ],
+    "requiredTech": "Печать Восьми Триграмм",
+    "strength": 25,
+    "attackSound": "nonmetalhit",
+    "rangedStrength": 38,
+    "range": 3,
+    "requiredResource": "Чакра",
+    "uniqueTo": "Удзусио",
+    "replaces": "Отряд фуиндзюцу"
+  },
+  {
+    "name": "Крылья павлина",
+    "unitType": "Archery",
+    "movement": 2,
+    "cost": 78,
+    "uniques": [
+      "[+1] Movement"
+    ],
+    "requiredTech": "Гэндзюцу",
+    "strength": 12,
+    "attackSound": "nonmetalhit",
+    "rangedStrength": 17,
+    "range": 2,
+    "upgradesTo": "Стихийная группа",
+    "obsoleteTech": "Футон",
+    "uniqueTo": "Хоси",
+    "replaces": "Отряд ниндзюцу"
+  },
+  {
+    "name": "Крылья павлина • элита",
+    "unitType": "Archery",
+    "movement": 2,
+    "cost": 270,
+    "uniques": [
+      "[+1] Movement"
+    ],
+    "requiredTech": "Секретные техники кланов",
+    "strength": 29,
+    "attackSound": "nonmetalhit",
+    "rangedStrength": 43,
+    "range": 2,
+    "uniqueTo": "Хоси",
+    "replaces": "Мастера стихий"
+  },
+  {
+    "name": "Оружейники Такуми",
+    "unitType": "Siege",
+    "movement": 2,
+    "cost": 72,
+    "uniques": [
+      "[+100]% Strength <vs cities> <when attacking>",
+      "[+1] Movement"
+    ],
+    "requiredTech": "Взрывные печати",
+    "strength": 10,
+    "attackSound": "nonmetalhit",
+    "rangedStrength": 13,
+    "range": 2,
+    "upgradesTo": "Разрушители барьеров",
+    "obsoleteTech": "Барьерные техники",
+    "uniqueTo": "Такуми",
+    "replaces": "Группа подрыва"
+  },
+  {
+    "name": "Оружейники Такуми • элита",
+    "unitType": "Siege",
+    "movement": 2,
+    "cost": 285,
+    "uniques": [
+      "[+100]% Strength <vs cities> <when attacking>",
+      "[+1] Movement"
+    ],
+    "requiredTech": "Печать Восьми Триграмм",
+    "strength": 25,
+    "attackSound": "nonmetalhit",
+    "rangedStrength": 38,
+    "range": 3,
+    "requiredResource": "Чакра",
+    "uniqueTo": "Такуми",
+    "replaces": "Отряд фуиндзюцу"
+  },
+  {
+    "name": "Ледяная стража",
+    "unitType": "Sword",
+    "movement": 2,
+    "cost": 80,
+    "uniques": [
+      "[+15]% Strength <when attacking>"
+    ],
+    "requiredTech": "Экзамен на тюнина",
+    "strength": 18,
+    "attackSound": "nonmetalhit",
+    "upgradesTo": "Дзёнин",
+    "obsoleteTech": "Школа дзёнинов",
+    "uniqueTo": "Юки",
+    "replaces": "Тюнин"
+  },
+  {
+    "name": "Ледяная стража • элита",
+    "unitType": "Sword",
+    "movement": 3,
+    "cost": 280,
+    "uniques": [
+      "Ignores Zone of Control",
+      "[+15]% Strength <when attacking>"
+    ],
+    "requiredTech": "Секретные техники кланов",
+    "strength": 48,
+    "attackSound": "nonmetalhit",
+    "requiredResource": "Чакра",
+    "uniqueTo": "Юки",
+    "replaces": "Капитан АНБУ"
+  }
+]

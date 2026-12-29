@@ -1,0 +1,434 @@
+[
+  {
+    "name": "Резиденция главы",
+    "cost": 0,
+    "uniques": [
+      "Indicates the capital city",
+      "Provides [2] [Чакра]"
+    ],
+    "isNationalWonder": true,
+    "production": 3,
+    "science": 4,
+    "gold": 4,
+    "culture": 2,
+    "cityStrength": 3
+  },
+  {
+    "name": "Академия шиноби",
+    "cost": 42,
+    "uniques": [
+      "New [Military] units start with [5] XP [in this city]"
+    ],
+    "science": 2,
+    "maintenance": 1,
+    "requiredTech": "Обет клана"
+  },
+  {
+    "name": "Лавка рамена",
+    "cost": 48,
+    "uniques": [],
+    "food": 2,
+    "requiredTech": "Обет клана"
+  },
+  {
+    "name": "Двор поручений",
+    "cost": 55,
+    "uniques": [],
+    "gold": 3,
+    "requiredTech": "Сигнальные тропы"
+  },
+  {
+    "name": "Зал чакры",
+    "cost": 78,
+    "uniques": [
+      "Provides [2] [Чакра]"
+    ],
+    "science": 1,
+    "maintenance": 1,
+    "requiredTech": "Контроль чакры"
+  },
+  {
+    "name": "Додзё",
+    "cost": 85,
+    "uniques": [
+      "New [Military] units start with [12] XP [in this city]"
+    ],
+    "maintenance": 1,
+    "requiredTech": "Тайдзюцу"
+  },
+  {
+    "name": "Кузница кунаев",
+    "cost": 78,
+    "uniques": [],
+    "production": 2,
+    "maintenance": 1,
+    "requiredTech": "Сюрикендзюцу"
+  },
+  {
+    "name": "Архив техник",
+    "cost": 110,
+    "uniques": [
+      "[+1 Science] per [3] population [in this city]"
+    ],
+    "science": 2,
+    "maintenance": 2,
+    "requiredTech": "Обмен свитками"
+  },
+  {
+    "name": "Госпиталь шиноби",
+    "cost": 130,
+    "uniques": [
+      "[Military] Units adjacent to this city heal [10] HP per turn when healing"
+    ],
+    "food": 2,
+    "happiness": 1,
+    "maintenance": 2,
+    "requiredTech": "Ирьёниндзюцу"
+  },
+  {
+    "name": "Дом даймё",
+    "cost": 100,
+    "uniques": [],
+    "culture": 2,
+    "gold": 2,
+    "requiredTech": "Договор с даймё"
+  },
+  {
+    "name": "Каменные ворота",
+    "cost": 130,
+    "uniques": [],
+    "cityStrength": 7,
+    "cityHealth": 50,
+    "requiredTech": "Дотон"
+  },
+  {
+    "name": "Сторожевая печать",
+    "cost": 92,
+    "uniques": [],
+    "cityStrength": 4,
+    "cityHealth": 25,
+    "requiredTech": "Взрывные печати"
+  },
+  {
+    "name": "Арена экзамена",
+    "cost": 135,
+    "uniques": [],
+    "culture": 3,
+    "happiness": 2,
+    "maintenance": 2,
+    "requiredTech": "Экзамен на тюнина"
+  },
+  {
+    "name": "Верфь речных патрулей",
+    "cost": 138,
+    "uniques": [
+      "Must be next to [Coast]",
+      "Connects trade routes over water",
+      "[+1 Food] from [Coast] tiles [in this city]"
+    ],
+    "gold": 2,
+    "requiredTech": "Суйтон"
+  },
+  {
+    "name": "Бюро разведки",
+    "cost": 190,
+    "uniques": [
+      "[+20]% [Science] [in this city]"
+    ],
+    "maintenance": 2,
+    "requiredTech": "Сенсорика"
+  },
+  {
+    "name": "Барьерный купол",
+    "cost": 175,
+    "uniques": [],
+    "cityStrength": 11,
+    "cityHealth": 65,
+    "maintenance": 2,
+    "requiredTech": "Барьерные техники"
+  },
+  {
+    "name": "Штаб снабжения",
+    "cost": 180,
+    "uniques": [
+      "[+20]% Production when constructing [Military] units [in this city]"
+    ],
+    "production": 3,
+    "maintenance": 2,
+    "requiredTech": "Штаб дивизий"
+  },
+  {
+    "name": "Хранилище печатей",
+    "cost": 212,
+    "uniques": [
+      "Provides [3] [Чакра]"
+    ],
+    "culture": 3,
+    "maintenance": 2,
+    "requiredTech": "Фуиндзюцу"
+  },
+  {
+    "name": "Питомник призыва",
+    "cost": 230,
+    "uniques": [
+      "Provides [1] [Гончие нинкэн]"
+    ],
+    "food": 3,
+    "production": 2,
+    "maintenance": 2,
+    "requiredTech": "Договор призыва"
+  },
+  {
+    "name": "Роща отшельников",
+    "cost": 277,
+    "uniques": [
+      "[+20]% [Production] [in this city]"
+    ],
+    "happiness": 2,
+    "maintenance": 3,
+    "requiredTech": "Сэндзюцу"
+  },
+  {
+    "name": "Дом собраний Каге",
+    "cost": 390,
+    "uniques": [
+      "[+25]% [Gold] [in all cities]"
+    ],
+    "isNationalWonder": true,
+    "requiredTech": "Совет пяти Каге"
+  },
+  {
+    "name": "Великий мост Страны Волн",
+    "cost": 285,
+    "uniques": [
+      "[+3 Gold] [in all cities]"
+    ],
+    "isWonder": true,
+    "culture": 3,
+    "requiredTech": "Обмен свитками"
+  },
+  {
+    "name": "Святилище масок",
+    "cost": 460,
+    "uniques": [
+      "Provides [5] [Чакра]",
+      "[+10]% [Science] [in all cities]"
+    ],
+    "isWonder": true,
+    "requiredTech": "Фуиндзюцу"
+  },
+  {
+    "name": "Нейтральный зал самураев",
+    "cost": 355,
+    "uniques": [
+      "Gain [240] [Gold] <if contribution is above [5]%>",
+      "[+12]% Strength <when defending> <if our contribution is the highest> <for [20] turns>"
+    ],
+    "buildingType": "International Project",
+    "requiredTech": "Совет пяти Каге"
+  },
+  {
+    "name": "Квартал клана",
+    "cost": 110,
+    "uniques": [],
+    "culture": 1,
+    "production": 1,
+    "maintenance": 1,
+    "requiredTech": "Договор с даймё"
+  },
+  {
+    "name": "Двор клана Хьюга",
+    "cost": 100,
+    "uniques": [
+      "[+2 Food] [in this city]"
+    ],
+    "uniqueTo": "Коноха",
+    "replaces": "Квартал клана",
+    "culture": 1,
+    "production": 1,
+    "maintenance": 1,
+    "requiredTech": "Договор с даймё"
+  },
+  {
+    "name": "Мастерская марионеток",
+    "cost": 100,
+    "uniques": [
+      "[+3 Gold] [in this city]"
+    ],
+    "uniqueTo": "Суна",
+    "replaces": "Квартал клана",
+    "culture": 1,
+    "production": 1,
+    "maintenance": 1,
+    "requiredTech": "Договор с даймё"
+  },
+  {
+    "name": "Дом семи мечей",
+    "cost": 100,
+    "uniques": [
+      "New [Military] units start with [10] XP [in this city]"
+    ],
+    "uniqueTo": "Кири",
+    "replaces": "Квартал клана",
+    "culture": 1,
+    "production": 1,
+    "maintenance": 1,
+    "requiredTech": "Договор с даймё"
+  },
+  {
+    "name": "Каменные террасы",
+    "cost": 100,
+    "uniques": [
+      "[+2 Production] [in this city]"
+    ],
+    "uniqueTo": "Ива",
+    "replaces": "Квартал клана",
+    "culture": 1,
+    "production": 1,
+    "maintenance": 1,
+    "requiredTech": "Договор с даймё"
+  },
+  {
+    "name": "Грозовой полигон",
+    "cost": 100,
+    "uniques": [
+      "[+15]% Production when constructing [Military] units [in this city]"
+    ],
+    "uniqueTo": "Кумо",
+    "replaces": "Квартал клана",
+    "culture": 1,
+    "production": 1,
+    "maintenance": 1,
+    "requiredTech": "Договор с даймё"
+  },
+  {
+    "name": "Башня дождя",
+    "cost": 100,
+    "uniques": [
+      "[+1 Happiness] [in this city]"
+    ],
+    "uniqueTo": "Амэ",
+    "replaces": "Квартал клана",
+    "culture": 1,
+    "production": 1,
+    "maintenance": 1,
+    "requiredTech": "Договор с даймё"
+  },
+  {
+    "name": "Бюро тайных свитков",
+    "cost": 100,
+    "uniques": [
+      "[+2 Science] [in this city]"
+    ],
+    "uniqueTo": "Куса",
+    "replaces": "Квартал клана",
+    "culture": 1,
+    "production": 1,
+    "maintenance": 1,
+    "requiredTech": "Договор с даймё"
+  },
+  {
+    "name": "Корни великого древа",
+    "cost": 100,
+    "uniques": [
+      "[+2 Culture] [in this city]"
+    ],
+    "uniqueTo": "Таки",
+    "replaces": "Квартал клана",
+    "culture": 1,
+    "production": 1,
+    "maintenance": 1,
+    "requiredTech": "Договор с даймё"
+  },
+  {
+    "name": "Подземная лаборатория",
+    "cost": 100,
+    "uniques": [
+      "[+15]% [Science] [in this city]"
+    ],
+    "uniqueTo": "Ото",
+    "replaces": "Квартал клана",
+    "culture": 1,
+    "production": 1,
+    "maintenance": 1,
+    "requiredTech": "Договор с даймё"
+  },
+  {
+    "name": "Купальни источников",
+    "cost": 100,
+    "uniques": [
+      "[+3 Gold] [in this city]"
+    ],
+    "uniqueTo": "Югакурэ",
+    "replaces": "Квартал клана",
+    "culture": 1,
+    "production": 1,
+    "maintenance": 1,
+    "requiredTech": "Договор с даймё"
+  },
+  {
+    "name": "Приют на перевале",
+    "cost": 100,
+    "uniques": [
+      "[+2 Food] [in this city]"
+    ],
+    "uniqueTo": "Симогакурэ",
+    "replaces": "Квартал клана",
+    "culture": 1,
+    "production": 1,
+    "maintenance": 1,
+    "requiredTech": "Договор с даймё"
+  },
+  {
+    "name": "Храм Удзумаки",
+    "cost": 100,
+    "uniques": [
+      "Provides [2] [Чакра]"
+    ],
+    "uniqueTo": "Удзусио",
+    "replaces": "Квартал клана",
+    "culture": 1,
+    "production": 1,
+    "maintenance": 1,
+    "requiredTech": "Договор с даймё"
+  },
+  {
+    "name": "Павильон метеорита",
+    "cost": 100,
+    "uniques": [
+      "[+2 Science] [in this city]"
+    ],
+    "uniqueTo": "Хоси",
+    "replaces": "Квартал клана",
+    "culture": 1,
+    "production": 1,
+    "maintenance": 1,
+    "requiredTech": "Договор с даймё"
+  },
+  {
+    "name": "Литейный двор",
+    "cost": 100,
+    "uniques": [
+      "Provides [1] [Чакропроводящий металл]"
+    ],
+    "uniqueTo": "Такуми",
+    "replaces": "Квартал клана",
+    "culture": 1,
+    "production": 1,
+    "maintenance": 1,
+    "requiredTech": "Договор с даймё"
+  },
+  {
+    "name": "Арсенал чакровой брони",
+    "cost": 100,
+    "uniques": [
+      "Provides [1] [Чакра]"
+    ],
+    "uniqueTo": "Юки",
+    "replaces": "Квартал клана",
+    "culture": 1,
+    "production": 1,
+    "maintenance": 1,
+    "requiredTech": "Договор с даймё"
+  }
+]

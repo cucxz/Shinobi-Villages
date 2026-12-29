@@ -1,0 +1,342 @@
+[
+  {
+    "name": "Доска поручений",
+    "text": "У ворот ждут заказчики. Какой ранг миссии поручить свободной команде?",
+    "civilopediaText": [
+      {
+        "extraImage": "Council/Доска поручений",
+        "imageSize": 72,
+        "centered": true
+      }
+    ],
+    "choices": [
+      {
+        "text": "D • Помощь жителям",
+        "uniques": [
+          "[+15]% [Food] [in all cities] <for [8] turns>",
+          "Gain [12] [Culture]"
+        ]
+      },
+      {
+        "text": "C • Охрана каравана",
+        "uniques": [
+          "Gain [70] [Gold]",
+          "[-5]% [Production] [in all cities] <for [5] turns>"
+        ]
+      },
+      {
+        "text": "B • Перехват свитка",
+        "uniques": [
+          "Triggers a [Перехват свитка] event <hidden from users>",
+          "Only available <after discovering [Экзамен на тюнина]>"
+        ]
+      },
+      {
+        "text": "A • За линией фронта",
+        "uniques": [
+          "Triggers a [За линией фронта] event <hidden from users>",
+          "Only available <when at war> <after discovering [Штаб дивизий]>"
+        ]
+      },
+      {
+        "text": "S • След Акацуки",
+        "uniques": [
+          "Triggers a [След Акацуки] event <hidden from users>",
+          "Only available <after discovering [Фуиндзюцу]>"
+        ]
+      }
+    ],
+    "uniques": [
+      "Only available <for [Major] Civilizations> <when number of [Cities] is more than [0]>"
+    ]
+  },
+  {
+    "name": "Перехват свитка",
+    "text": "Гонец оставил свиток в пустом лагере. На печати след чужой чакры.",
+    "civilopediaText": [
+      {
+        "extraImage": "Council/Перехват свитка",
+        "imageSize": 72,
+        "centered": true
+      }
+    ],
+    "choices": [
+      {
+        "text": "Рассеять ловушку",
+        "uniques": [
+          "Gain [90] [Science]",
+          "[-10]% [Gold] [in all cities] <for [6] turns>"
+        ]
+      },
+      {
+        "text": "Проследить за гонцом",
+        "uniques": [
+          "[+1] Sight <for [Military] units> <for [8] turns>",
+          "Gain [35] [Gold]"
+        ]
+      }
+    ],
+    "uniques": [
+      "Only available <for [Major] Civilizations>"
+    ]
+  },
+  {
+    "name": "За линией фронта",
+    "text": "Связная нашла путь в тыл, но вывести всех до рассвета не получится.",
+    "civilopediaText": [
+      {
+        "extraImage": "Council/За линией фронта",
+        "imageSize": 72,
+        "centered": true
+      }
+    ],
+    "choices": [
+      {
+        "text": "Увести раненых",
+        "uniques": [
+          "[+12] HP when healing <for [8] turns>",
+          "Gain [65] [Culture]"
+        ]
+      },
+      {
+        "text": "Удержать проход",
+        "uniques": [
+          "[+18]% Strength <when attacking> <for [7] turns>",
+          "[-15]% [Gold] [in all cities] <for [7] turns>"
+        ]
+      }
+    ],
+    "uniques": [
+      "Only available <for [Major] Civilizations>"
+    ]
+  },
+  {
+    "name": "След Акацуки",
+    "text": "У границы пропала команда, охранявшая сведения о джинчурики. Как поступит совет?",
+    "civilopediaText": [
+      {
+        "extraImage": "Council/След Акацуки",
+        "imageSize": 72,
+        "centered": true
+      }
+    ],
+    "choices": [
+      {
+        "text": "Скрыть следы печатью",
+        "uniques": [
+          "[+20]% Strength <when defending> <for [10] turns>",
+          "[-12]% [Science] [in all cities] <for [10] turns>"
+        ]
+      },
+      {
+        "text": "Отправить отряд поиска",
+        "uniques": [
+          "[1] free [Искатель АНБУ] units appear",
+          "[-20]% [Gold] [in all cities] <for [10] turns>"
+        ]
+      },
+      {
+        "text": "Поделиться сведениями",
+        "uniques": [
+          "Gain [115] [Culture]",
+          "Gifts of Gold to City-States generate [+50]% more Influence <for [10] turns>"
+        ]
+      }
+    ],
+    "uniques": [
+      "Only available <for [Major] Civilizations>"
+    ]
+  },
+  {
+    "name": "Два свитка",
+    "text": "В Лесу смерти команда добыла свиток Неба. Следы у реки ведут к обладателям свитка Земли.",
+    "civilopediaText": [
+      {
+        "extraImage": "Council/Два свитка",
+        "imageSize": 72,
+        "centered": true
+      }
+    ],
+    "choices": [
+      {
+        "text": "Следить из укрытия",
+        "uniques": [
+          "Gain [55] [Science]",
+          "[+1] Sight <for [Scout] units> <for [12] turns>"
+        ]
+      },
+      {
+        "text": "Вызвать на поединок",
+        "uniques": [
+          "New [Military] units start with [12] XP [in all cities] <for [12] turns>"
+        ]
+      },
+      {
+        "text": "Спасти раненых соперников",
+        "uniques": [
+          "Gain [55] [Culture]",
+          "[+1 Happiness] [in all cities] <for [12] turns>"
+        ]
+      }
+    ],
+    "uniques": [
+      "Only available <for [Major] Civilizations>"
+    ]
+  },
+  {
+    "name": "Угроза у ворот",
+    "text": "Сигнальные костры предупреждают о вторжении. Время принять первое решение.",
+    "civilopediaText": [
+      {
+        "extraImage": "Council/Угроза у ворот",
+        "imageSize": 72,
+        "centered": true
+      }
+    ],
+    "choices": [
+      {
+        "text": "Закрыть ворота",
+        "uniques": [
+          "[+20]% Strength for cities <with a garrison> <for [8] turns>"
+        ]
+      },
+      {
+        "text": "Собрать резерв",
+        "uniques": [
+          "[+25]% Production when constructing [Military] units [in all cities] <for [8] turns>",
+          "[-10]% [Gold] [in all cities] <for [8] turns>"
+        ]
+      }
+    ],
+    "uniques": [
+      "Only available <for [Major] Civilizations>"
+    ]
+  },
+  {
+    "name": "Совместная миссия",
+    "text": "Дружественная деревня приглашает наших учеников на совместные сборы.",
+    "civilopediaText": [
+      {
+        "extraImage": "Council/Совместная миссия",
+        "imageSize": 72,
+        "centered": true
+      }
+    ],
+    "choices": [
+      {
+        "text": "Обменяться техниками",
+        "uniques": [
+          "Gain [45] [Science]"
+        ]
+      },
+      {
+        "text": "Открыть торговую тропу",
+        "uniques": [
+          "Gain [55] [Gold]"
+        ]
+      },
+      {
+        "text": "Сверить список нукэнинов",
+        "uniques": [
+          "[+10]% Strength <vs [Barbarians] units> <for [15] turns>",
+          "Gain [20] [Culture]"
+        ]
+      }
+    ],
+    "uniques": [
+      "Only available <for [Major] Civilizations> <after discovering [Договор с даймё]>"
+    ]
+  },
+  {
+    "name": "Саммит в Стране Железа",
+    "text": "Самураи гарантируют безопасность переговоров. Какую задачу поручить своей делегации?",
+    "civilopediaText": [
+      {
+        "extraImage": "Council/Саммит в Стране Железа",
+        "imageSize": 72,
+        "centered": true
+      }
+    ],
+    "choices": [
+      {
+        "text": "Общая разведка",
+        "uniques": [
+          "[+1] Sight <for [Military] units> <for [25] turns>"
+        ]
+      },
+      {
+        "text": "Собрать медиков",
+        "uniques": [
+          "[2] free [Полевой медик] units appear"
+        ]
+      },
+      {
+        "text": "Сохранить независимость",
+        "uniques": [
+          "Gain [300] [Gold]",
+          "[+15]% [Culture] [in all cities] <for [15] turns>"
+        ]
+      }
+    ],
+    "uniques": [
+      "Only available <for [Major] Civilizations>"
+    ]
+  },
+  {
+    "name": "Цена метеорита",
+    "text": "Ученики Звезды заболели после тренировок. Наставники просят пересмотреть режим.",
+    "civilopediaText": [
+      {
+        "extraImage": "Council/Цена метеорита",
+        "imageSize": 72,
+        "centered": true
+      }
+    ],
+    "choices": [
+      {
+        "text": "Прервать тренировки",
+        "uniques": [
+          "[+2 Happiness] [in all cities] <for [18] turns>"
+        ]
+      },
+      {
+        "text": "Усилить наблюдение",
+        "uniques": [
+          "[+25]% [Science] [in all cities] <for [18] turns>",
+          "[-10]% [Food] [in all cities] <for [18] turns>"
+        ]
+      }
+    ],
+    "uniques": [
+      "Only available <for [Major] Civilizations> <for [Хоси] Civilizations>"
+    ]
+  },
+  {
+    "name": "Возрождение Водоворота",
+    "text": "Семьи Удзумаки вернули в храм старые записи. Как восстановить школу печатей?",
+    "civilopediaText": [
+      {
+        "extraImage": "Council/Возрождение Водоворота",
+        "imageSize": 72,
+        "centered": true
+      }
+    ],
+    "choices": [
+      {
+        "text": "Собрать учеников",
+        "uniques": [
+          "[+20]% [Science] [in all cities] <for [18] turns>"
+        ]
+      },
+      {
+        "text": "Усилить барьеры",
+        "uniques": [
+          "[+15]% Strength <when defending> <for [18] turns>"
+        ]
+      }
+    ],
+    "uniques": [
+      "Only available <for [Major] Civilizations> <for [Удзусио] Civilizations>"
+    ]
+  }
+]
